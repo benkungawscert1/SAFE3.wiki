@@ -10,8 +10,7 @@
 
 
 <figure class="video_container">
-  <iframe src="http://10.16.1.96:10080/app/kibana#/discover/cd703170-aa5a-11e7-8bac-af67e8951582?_g=()
-" frameborder="0" allowfullscreen="true"> </iframe>
+  <iframe src="http://10.16.1.96:10080/app/kibana#/discover/cd703170-aa5a-11e7-8bac-af67e8951582?_g=()" frameborder="0" allowfullscreen="true"> </iframe>
 </figure>
 
 
