@@ -7,3 +7,4 @@
 
 * Mail  setting for sending acer.com
 ![email_setting_edcove.png](https://github.com/benkungawscert1/webhook1/blob/master/email_setting_edcove.png)
+* gmail testing (X)
