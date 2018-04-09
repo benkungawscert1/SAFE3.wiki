@@ -7,7 +7,7 @@ safe-host@localhost:~/log_generator$ python log_generator.py 10.16.1.96
 | [U] Ubuntu                         | [I] Windows-IIS                    |
 | [E] Exchange                       |                                    |
 ---------------------------------------------------------------------------
-> R
+R
 `
 * Wireless-Ruckus-User_Behavior_eDC
 <br>Action: *join* OR *rejoin* OR *leave* OR *disconnect*
