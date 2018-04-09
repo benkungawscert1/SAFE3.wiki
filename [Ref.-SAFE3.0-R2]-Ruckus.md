@@ -5,13 +5,9 @@
 * Wireless-Ruckus-User_Behavior_eDC
 <br>Action: *join* OR *rejoin* OR *leave* OR *disconnect*
 ![search_default_Wireless-Ruckus-User_Behavior_eDC.png](https://github.com/benkungawscert1/webhook1/blob/master/search_default_Wireless-Ruckus-User_Behavior_eDC.png)
+[http://10.16.1.96:10080/goto/86cc2f8effd7d2801eeff90ece5bbf84](http://10.16.1.96:10080/goto/86cc2f8effd7d2801eeff90ece5bbf84)
 
 
-
-
-<figure class="video_container">
-  <iframe src="http://10.16.1.96:10080/app/kibana#/discover/cd703170-aa5a-11e7-8bac-af67e8951582?_g=()" frameborder="0" allowfullscreen="true"> </iframe>
-</figure>
 
 
 * Wireless report example
