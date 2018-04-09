@@ -1,4 +1,4 @@
-*Log Generator [R] 
+*Log Generator :: [R] Ruckus
 ![log_generator.png](https://github.com/benkungawscert1/webhook1/blob/master/log_generator.png)
 
 
