@@ -1,10 +1,11 @@
 * Generate log from Log Generator :: [R] Ruckus
 ![log_generator.png](https://github.com/benkungawscert1/webhook1/blob/master/log_generator.png)
+
 * Save a Search :: 
 ***
 `Search >> Keyword`
-<br>Ruckus_action_joins
-<br>`action = joins`
+<br>save a search as Ruckus_action_joins
+<br>query command as `action = joins`
 ![https://github.com/benkungawscert1/webhook1/blob/master/search_Ruckus_action_joins.png](https://github.com/benkungawscert1/webhook1/blob/master/search_Ruckus_action_joins.png)
 
 * Create an Alert :: Alert >> Management
