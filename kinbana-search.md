@@ -27,8 +27,9 @@ Ruckus
 
 
 * Grouping
+
 |Syntax          | text1 AND text2              | tbd            |
 | -------------  | -------------                | -------------  |
 |Description     | Grouping                     | tbd            |
-|Query string    | `"User\[70" AND  disconnects`  | tbd            |
+|Query string    | "User\[70" AND  disconnects  | tbd            |`
 
