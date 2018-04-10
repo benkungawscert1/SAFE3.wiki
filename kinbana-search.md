@@ -1,6 +1,6 @@
 Ruckus
-[https://www.elastic.co/guide/en/elasticsearch/reference/6.2/query-dsl-query-string-query.html#_field_names](https://www.elastic.co/guide/en/elasticsearch/reference/6.2/query-dsl-query-string-query.html#_field_names)
-
+* * [https://www.elastic.co/guide/en/elasticsearch/reference/6.2/query-dsl-query-string-query.html#_field_names](https://www.elastic.co/guide/en/elasticsearch/reference/6.2/query-dsl-query-string-query.html#_field_names)
+* * [https://enterprise.arcgis.com/en/inspire/latest/inspire-services/using-lucene-search-text-queries.htm](https://enterprise.arcgis.com/en/inspire/latest/inspire-services/using-lucene-search-text-queries.htm)
 ***
 
 * _field_names:field contains the exact phrase
