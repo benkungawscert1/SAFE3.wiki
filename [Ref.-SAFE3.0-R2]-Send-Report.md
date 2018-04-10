@@ -13,9 +13,8 @@
 ***
 `Report >> Management`
 ![https://github.com/benkungawscert1/webhook1/blob/master/safe3r2_report_management.png](https://github.com/benkungawscert1/webhook1/blob/master/safe3r2_report_management.png)
-
-
-
+`Report >> Management >> Edit chart`
+![https://github.com/benkungawscert1/webhook1/blob/master/safe3r2_report_management_content_chart_edit.png](https://github.com/benkungawscert1/webhook1/blob/master/safe3r2_report_management_content_chart_edit.png)
 
 * Send Report Setting
 ***
