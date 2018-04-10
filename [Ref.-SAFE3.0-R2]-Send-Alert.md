@@ -2,7 +2,12 @@
 ![log_generator.png](https://github.com/benkungawscert1/webhook1/blob/master/log_generator.png)
 
 
-* Save a Search :: Ruckus_action_joins
+* Save a Search :: 
+
+***
+
+`Search >> Keyword`
+<br>Ruckus_action_joins
 <br>`action = joins`
 ![https://github.com/benkungawscert1/webhook1/blob/master/search_Ruckus_action_joins.png](https://github.com/benkungawscert1/webhook1/blob/master/search_Ruckus_action_joins.png)
 
