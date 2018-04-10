@@ -24,4 +24,8 @@
 * Check Mail 
 ![https://github.com/benkungawscert1/webhook1/blob/master/mail_alert_receive.png](https://github.com/benkungawscert1/webhook1/blob/master/mail_alert_receive.png)
 
+* See related references
+***
+[Mail Settings](https://github.com/benkungawscert1/SAFE3/wiki/%5BRef.-SAFE3.0-R2-%5D-Email)
+
 
