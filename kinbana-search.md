@@ -1,7 +1,7 @@
-_field_names:field contains the exact phrase
+* _field_names:field contains the exact phrase
 
-* field: "text"
-** action: "repeatedly fails authentication when joining"
+|           | field: "text"                    | -field: "text" |
+|           | -------------                    | -------------  |
+|Description| field contains the exact phrase  | to exclude different text  |
+|Ruckus Log | action: "repeatedly fails authentication when joining"  | -action: "repeatedly fails authentication when joining"  |
 
-* -field: "text" , to exclude different text,
-** -action: "repeatedly fails authentication when joining"
