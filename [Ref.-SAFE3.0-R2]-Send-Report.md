@@ -9,6 +9,14 @@
 <br>save a search as Ruckus_action_joins
 <br>query command as `action = joins`
 ![https://github.com/benkungawscert1/webhook1/blob/master/search_Ruckus_action_joins.png](https://github.com/benkungawscert1/webhook1/blob/master/search_Ruckus_action_joins.png)
+* Create a report
+***
+`Report >> Management`
+![https://github.com/benkungawscert1/webhook1/blob/master/safe3r2_report_management.png](https://github.com/benkungawscert1/webhook1/blob/master/safe3r2_report_management.png)
+
+
+
+
 * Send Report Setting
 ***
 `Report >> Schedule`
