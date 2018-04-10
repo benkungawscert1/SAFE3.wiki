@@ -24,7 +24,7 @@
 * Check mail
 ![https://github.com/benkungawscert1/webhook1/blob/master/mail_report_receive.png](https://github.com/benkungawscert1/webhook1/blob/master/mail_report_receive.png)
 ** file
-
+https://github.com/benkungawscert1/webhook1/blob/master/Ruckus%20action%20join%20Report
 [https://github.com/benkungawscert1/webhook1/blob/master/Ruckus%20action%20join%20Report](https://github.com/benkungawscert1/webhook1/blob/master/Ruckus%20action%20join%20Report)
 * Refer to  
 ***
