@@ -8,10 +8,14 @@
 <br>query command as `action = joins`
 ![https://github.com/benkungawscert1/webhook1/blob/master/search_Ruckus_action_joins.png](https://github.com/benkungawscert1/webhook1/blob/master/search_Ruckus_action_joins.png)
 
-* Create an Alert :: Alert >> Management
+* Create an Alert :: 
+***
+`Alert >> Management`
 ![https://github.com/benkungawscert1/webhook1/blob/master/safe3r2_send_alert.png](https://github.com/benkungawscert1/webhook1/blob/master/safe3r2_send_alert.png)
 
-* Check Events :: Alert >> Event
+* Check Events :: 
+***
+`Alert >> Event`
 ![https://github.com/benkungawscert1/webhook1/blob/master/safe3r2_alert_event.png](https://github.com/benkungawscert1/webhook1/blob/master/safe3r2_alert_event.png)
 
 
