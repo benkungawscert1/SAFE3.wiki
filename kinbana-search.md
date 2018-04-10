@@ -17,4 +17,10 @@ Ruckus
 |Description     | with the OR operator             | omit the OR operator  |
 |Query string    | action: ("rejoins" OR  "leave")  | action: ("rejoins"   "leave")  |
 
+* Wildcard Regular expression
+
+|Syntax          | field: /.*text/                    | -field: "text" |
+| -------------  | -------------                    | -------------  |
+|Description     |allow_leading_wildcard             | omit the OR operator  |
+|Query string    | APName: /.*135/  | action: ("rejoins"   "leave")  |
 
