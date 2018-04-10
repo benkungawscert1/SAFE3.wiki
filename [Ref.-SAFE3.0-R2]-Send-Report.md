@@ -24,7 +24,8 @@
 * Check mail
 ![https://github.com/benkungawscert1/webhook1/blob/master/mail_report_receive.png](https://github.com/benkungawscert1/webhook1/blob/master/mail_report_receive.png)
 ** file [Ruckus action join Report](https://github.com/benkungawscert1/webhook1/blob/master/Ruckus%20action%20join%20Report "Ruckus action join Report")
-* Refer to  
+
+* See related references
 ***
 [Mail Settings](https://github.com/benkungawscert1/SAFE3/wiki/%5BRef.-SAFE3.0-R2-%5D-Email)
 
