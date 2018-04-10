@@ -1,7 +1,20 @@
+Ruckus
+
+***
+
 * _field_names:field contains the exact phrase
 
 |Syntax          | field: "text"                    | -field: "text" |
 | -------------  | -------------                    | -------------  |
 |Description     | field contains the exact phrase  | to exclude different text  |
-|Ruckus Log      | action: "repeatedly fails authentication when joining"  | -action: "repeatedly fails authentication when joining"  |
+|Query string      | action: "repeatedly fails authentication when joining"  | -action: "repeatedly fails authentication when joining"  |
+
+
+* _field_names:field contains text1 or text2 
+
+|Syntax          | field: "text"                    | -field: "text" |
+| -------------  | -------------                    | -------------  |
+|Description     | with the OR operator             | omit the OR operator  |
+|Query string    | action: ("rejoins" OR  "leave")  | action: ("rejoins"   "leave")  |
+
 
