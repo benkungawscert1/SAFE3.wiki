@@ -1,4 +1,7 @@
 _field_names:field contains the exact phrase
 
-* action: "repeatedly fails authentication when joining"
-* -action: "repeatedly fails authentication when joining"
+* field: "text"
+** action: "repeatedly fails authentication when joining"
+
+* -field: "text" , to exclude different text,
+** -action: "repeatedly fails authentication when joining"
