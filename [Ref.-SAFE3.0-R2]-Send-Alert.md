@@ -3,9 +3,10 @@
 
 
 * Save a search :: Ruckus_action_joins
+<br>`action = joins`
 ![https://github.com/benkungawscert1/webhook1/blob/master/search_Ruckus_action_joins.png](https://github.com/benkungawscert1/webhook1/blob/master/search_Ruckus_action_joins.png)
 
-<br>`action = joins`
+
 
 
 * Wireless report example
