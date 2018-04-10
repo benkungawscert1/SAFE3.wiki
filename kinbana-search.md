@@ -1,4 +1,5 @@
 Ruckus
+[https://www.elastic.co/guide/en/elasticsearch/reference/6.2/query-dsl-query-string-query.html#_field_names](https://www.elastic.co/guide/en/elasticsearch/reference/6.2/query-dsl-query-string-query.html#_field_names)
 
 ***
 
@@ -23,4 +24,11 @@ Ruckus
 | -------------  | -------------                    | -------------  |
 |Description     |allow_leading_wildcard             | omit the OR operator  |
 |Query string    | APName: /.*135/  | action: ("rejoins"   "leave")  |
+
+
+* Grouping
+|Syntax          | text1 AND text2              | tbd            |
+| -------------  | -------------                | -------------  |
+|Description     |Grouping                      | tbd            |
+|Query string    | "User\[70" AND  disconnects  | tbd            |
 
