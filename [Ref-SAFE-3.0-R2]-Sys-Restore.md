@@ -1,10 +1,11 @@
 * Backup :: 
 ***
-`System >> Backup/Restore >> Backup Storage`
+`System >> Backup/Restore >> Configuration >> Restore`
 
-| Store Device   | NFS connect              |
-| ---            | ---                      |
-| NFS            | 10.16.1.101:/mnt/nfsshare|
+| ---        | Restore System Configuration     |Restore Data                                        |
+| ---        | ---                              | ---                                                |
+|Action      | Restore                          | Restore                                            |
+|Select File |YYYY-MM-DD HH::MM::SS             | YYYY-MM-DD HH::MM::SS                              |
 
 ![https://github.com/benkungawscert1/webhook1/blob/master/safe3r2_backupStorage_nfs.png](https://github.com/benkungawscert1/webhook1/blob/master/safe3r2_backupStorage_nfs.png)
 
