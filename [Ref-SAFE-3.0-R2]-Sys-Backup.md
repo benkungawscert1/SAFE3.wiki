@@ -1,6 +1,6 @@
 * Backup :: 
 ***
-`System >> Backup/Restore >> Backup Storage`
+`System >> Backup/Restore >> Configuration >> Backup Storage`
 
 | Store Device   | NFS connect              |
 | ---            | ---                      |
