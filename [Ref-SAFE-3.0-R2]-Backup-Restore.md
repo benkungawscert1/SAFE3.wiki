@@ -19,3 +19,12 @@ Click Execute button for testing
 
 ![https://github.com/benkungawscert1/webhook1/blob/master/safe3r2_backupPolicy_setting.png](https://github.com/benkungawscert1/webhook1/blob/master/safe3r2_backupPolicy_setting.png)
 
+* Task Status :: 
+***
+`System >> Task Status` 
+
+| Search   |
+| ---      |
+| NFS      |
+
+![https://github.com/benkungawscert1/webhook1/blob/master/safe3r2_TaskStatus_nfs.png](https://github.com/benkungawscert1/webhook1/blob/master/safe3r2_TaskStatus_nfs.png)
