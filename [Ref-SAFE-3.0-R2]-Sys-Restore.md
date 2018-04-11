@@ -7,7 +7,7 @@
 |Action      | Restore                          | Restore                                            |
 |Select File |YYYY-MM-DD HH::MM::SS             | YYYY-MM-DD HH::MM::SS                              |
 
-![https://github.com/benkungawscert1/webhook1/blob/master/safe3r2_backupStorage_nfs.png](https://github.com/benkungawscert1/webhook1/blob/master/safe3r2_backupStorage_nfs.png)
+![https://github.com/benkungawscert1/webhook1/blob/master/safe3r2_Restore_nfs.png](https://github.com/benkungawscert1/webhook1/blob/master/safe3r2_Restore_nfs.png)
 
 `System >> Backup/Restore >> Backup Policy` 
 Click Execute button for testing 
