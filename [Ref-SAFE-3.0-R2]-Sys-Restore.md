@@ -9,22 +9,12 @@
 
 ![https://github.com/benkungawscert1/webhook1/blob/master/safe3r2_Restore_nfs.png](https://github.com/benkungawscert1/webhook1/blob/master/safe3r2_Restore_nfs.png)
 
-`System >> Backup/Restore >> Backup Policy` 
-Click Execute button for testing 
-
-| ---              | Backup System Configuration     | Backup Data                                        |
-| ---              | ---                             | ---                                                |
-|Action            | Execute                         | Execute                                            |
-|Filename could be | safe3_config_20180411141250.des3| safe3_index_20180411152019-s20180410-e20180410.des3|
-
-![https://github.com/benkungawscert1/webhook1/blob/master/safe3r2_Restore_nfs.png](https://github.com/benkungawscert1/webhook1/blob/master/safe3r2_Restore_nfs.png)
-
 * Task Status :: 
 ***
 `System >> Task Status` 
 
-| Search   |
-| ---      |
-| NFS      |
+| Search              |
+| ---                 |
+| Backup Restore      |
 
-![https://github.com/benkungawscert1/webhook1/blob/master/safe3r2_TaskStatus_nfs.png](https://github.com/benkungawscert1/webhook1/blob/master/safe3r2_TaskStatus_nfs.png)
+![https://github.com/benkungawscert1/webhook1/blob/master/safe3r2_TaskStatus_Restore_nfs.png](https://github.com/benkungawscert1/webhook1/blob/master/safe3r2_TaskStatus_Restore_nfs.png)
