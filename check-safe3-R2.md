@@ -10,7 +10,7 @@ tcp6       0      0 :::10080                :::*                    LISTEN      
 tcp6       0      0 :::514                  :::*                    LISTEN      8641/docker-proxy
 ```
 * Validate in ElasticSearch
-** [https://fabianlee.org/2017/04/16/elk-installing-metricbeat-for-collecting-system-and-application-metrics/](https://fabianlee.org/2017/04/16/elk-installing-metricbeat-for-collecting-system-and-application-metrics/)
+* * [https://fabianlee.org/2017/04/16/elk-installing-metricbeat-for-collecting-system-and-application-metrics/](https://fabianlee.org/2017/04/16/elk-installing-metricbeat-for-collecting-system-and-application-metrics/)
 ``` shell
 root@localhost:~# curl -u safe3r2:safe3r2pw -XGET 'http://10.16.1.96:514/metricbeat-*/_search?pretty=true&q=*:*&size=2'
 {
