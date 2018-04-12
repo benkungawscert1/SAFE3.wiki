@@ -9,3 +9,109 @@ tcp6       0      0 :::22                   :::*                    LISTEN      
 tcp6       0      0 :::10080                :::*                    LISTEN      1140/docker-proxy
 tcp6       0      0 :::514                  :::*                    LISTEN      8641/docker-proxy
 ```
+* Validate in ElasticSearch
+``` shell
+root@localhost:~# curl -u safe3r2:safe3r2pw -XGET 'http://10.16.1.96:514/metricbeat-*/_search?pretty=true&q=*:*&size=2'
+{
+  "took" : 24,
+  "timed_out" : false,
+  "_shards" : {
+    "total" : 10,
+    "successful" : 10,
+    "failed" : 0
+  },
+  "hits" : {
+    "total" : 68855,
+    "max_score" : 1.0,
+    "hits" : [
+      {
+        "_index" : "metricbeat-2018.04.11",
+        "_type" : "metricsets",
+        "_id" : "AWK2_QNl2Ho5YPkD3BKv",
+        "_score" : 1.0,
+        "_source" : {
+          "@timestamp" : "2018-04-11T07:07:49.293Z",
+          "beat" : {
+            "hostname" : "localhost",
+            "name" : "localhost",
+            "version" : "5.4.3"
+          },
+          "metricset" : {
+            "module" : "system",
+            "name" : "cpu",
+            "rtt" : 875
+          },
+          "system" : {
+            "cpu" : {
+              "cores" : 1,
+              "idle" : {
+                "pct" : 0.8196
+              },
+              "iowait" : {
+                "pct" : 0.0105
+              },
+              "irq" : {
+                "pct" : 0.0
+              },
+              "nice" : {
+                "pct" : 0.0
+              },
+              "softirq" : {
+                "pct" : 0.0017
+              },
+              "steal" : {
+                "pct" : 0.0
+              },
+              "system" : {
+                "pct" : 0.0289
+              },
+              "user" : {
+                "pct" : 0.1393
+              }
+            }
+          },
+          "type" : "metricsets"
+        }
+      },
+      {
+        "_index" : "metricbeat-2018.04.11",
+        "_type" : "metricsets",
+        "_id" : "AWK2_QNl2Ho5YPkD3BKy",
+        "_score" : 1.0,
+        "_source" : {
+          "@timestamp" : "2018-04-11T07:07:49.326Z",
+          "beat" : {
+            "hostname" : "localhost",
+            "name" : "localhost",
+            "version" : "5.4.3"
+          },
+          "metricset" : {
+            "module" : "system",
+            "name" : "network",
+            "rtt" : 448
+          },
+          "system" : {
+            "network" : {
+              "in" : {
+                "bytes" : 0,
+                "dropped" : 0,
+                "errors" : 0,
+                "packets" : 0
+              },
+              "name" : "vetha150cc7",
+              "out" : {
+                "bytes" : 830,
+                "dropped" : 0,
+                "errors" : 0,
+                "packets" : 11
+              }
+            }
+          },
+          "type" : "metricsets"
+        }
+      }
+    ]
+  }
+}
+
+```
