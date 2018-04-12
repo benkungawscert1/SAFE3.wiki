@@ -1,5 +1,11 @@
 
 ``` shell
+root@localhost:/eDC/other-script# docker ps
+CONTAINER ID        IMAGE                               COMMAND                  CREATED             STATUS              PORTS                                                                                           NAMES
+94e3dbb20491        devops.edcove.com/safe3-ui:1.0.3    "/entrypoint.sh su..."   9 hours ago         Up 22 hours         0.0.0.0:10080->8000/t               cp                                                          safe3-ui
+9338c384ad39        devops.edcove.com/safe3-elk:1.0.3   "/entrypoint.sh su..."   9 hours ago         Up 4 hours          9200/tcp, 0.0.0.0:930               0->9300/tcp, 0.0.0.0:514->8514/tcp, 0.0.0.0:514->8514/udp   safe3-elk
+
+
 root@localhost:~# netstat -ntlp | grep LISTEN
 
 tcp        0      0 0.0.0.0:9000            0.0.0.0:*               LISTEN      1026/python
