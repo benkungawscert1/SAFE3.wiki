@@ -25,7 +25,11 @@ root@localhost:~# curl -u safe3r2:safe3r2pw -XGET 'http://192.168.250.10:9200'
   },
   "tagline" : "You Know, for Search"
 }
+#asking for a total count
+root@localhost:/etc/metricbeat# curl -u safe3r2:safe3r2pw -XGET 'http://192.168.250.10:9200/metricbeat-*/_count'
+{"count":70605,"_shards":{"total":10,"successful":10,"failed":0}}
 
+#verify that the ‘metricbeat-YYYY.MM.DD’ index is being populated 
 root@localhost:~# curl -u safe3r2:safe3r2pw -XGET 'http://10.16.1.96:514/metricbeat-*/_search?pretty=true&q=*:*&size=2'
 {
   "took" : 24,
