@@ -1,6 +1,7 @@
 
 `
 root@localhost:~# netstat -ntlp | grep LISTEN
+<br>
 tcp        0      0 0.0.0.0:9000            0.0.0.0:*               LISTEN      1026/python
 tcp        0      0 0.0.0.0:22              0.0.0.0:*               LISTEN      826/sshd
 tcp6       0      0 :::9300                 :::*                    LISTEN      8630/docker-proxy
