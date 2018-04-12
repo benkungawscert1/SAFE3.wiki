@@ -9,9 +9,23 @@ tcp6       0      0 :::22                   :::*                    LISTEN      
 tcp6       0      0 :::10080                :::*                    LISTEN      1140/docker-proxy
 tcp6       0      0 :::514                  :::*                    LISTEN      8641/docker-proxy
 ```
-* Validate in ElasticSearch
-* * [https://fabianlee.org/2017/04/16/elk-installing-metricbeat-for-collecting-system-and-application-metrics/](https://fabianlee.org/2017/04/16/elk-installing-metricbeat-for-collecting-system-and-application-metrics/)
+* Validate in ElasticSearch  [https://fabianlee.org/2017/04/16/elk-installing-metricbeat-for-collecting-system-and-application-metrics/](https://fabianlee.org/2017/04/16/elk-installing-metricbeat-for-collecting-system-and-application-metrics/)
 ``` shell
+root@localhost:~# curl -u safe3r2:safe3r2pw -XGET 'http://192.168.250.10:9200'
+{
+  "name" : "a",
+  "cluster_name" : "safe3",
+  "cluster_uuid" : "wLy7_WCNRmOOEKV-e7UCyQ",
+  "version" : {
+    "number" : "5.4.1",
+    "build_hash" : "2cfe0df",
+    "build_date" : "2017-05-29T16:05:51.443Z",
+    "build_snapshot" : false,
+    "lucene_version" : "6.5.1"
+  },
+  "tagline" : "You Know, for Search"
+}
+
 root@localhost:~# curl -u safe3r2:safe3r2pw -XGET 'http://10.16.1.96:514/metricbeat-*/_search?pretty=true&q=*:*&size=2'
 {
   "took" : 24,
