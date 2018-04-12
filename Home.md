@@ -3,9 +3,9 @@ My SAFE3 R2 wiki!
 ***
 * Case Study for SARE3.0 R2 Portal
 
-| HOME           | S          |R   |D        | A |C  |S   |
+| HOME           | Search          |Report   |Dashboard        | Alert |Configuration  |System   |
 | ---            | ---        |--- | ---     |---|---|--- |
-|  TBD       | TBD|[R](https://github.com/benkungawscert1/SAFE3/wiki/%5BRef.-SAFE3.0-R2%5D-Send-Report)    |         |   |---|---| 
+|  H      | Search|[R](https://github.com/benkungawscert1/SAFE3/wiki/%5BRef.-SAFE3.0-R2%5D-Send-Report)    |   D      |  A |---|---| 
 
 * Login 
 * Installation
