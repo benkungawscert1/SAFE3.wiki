@@ -1,5 +1,5 @@
 
-* Default Login :: 
+* Default Web Login :: 
 ***
 | URL         |http://10.16.1.96:10080/login/    | 
 | ---         | ---                              | 
