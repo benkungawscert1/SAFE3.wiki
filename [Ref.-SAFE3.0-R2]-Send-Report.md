@@ -1,4 +1,4 @@
-### My SAFE3 R2 wiki!  <img src="https://github.com/benkungawscert1/webhook1/blob/master/safer2logo_v5.png" align="top" height="28" width="28">
+### My SAFE3 R2 wiki! 
 ***
 |<a href="https://github.com/benkungawscert1/SAFE3/wiki"><img src="https://github.com/benkungawscert1/webhook1/blob/master/home.png" align="top" height="18" width="18"> Generic</a>  | Search&Dashboard |Report&Alert |Conf |System   |
 |:---            |:---             |:---      |:---               |:---                 |
