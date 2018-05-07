@@ -1,6 +1,6 @@
 ### [safe3_r2_1.0.4_03](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03)
-#### [Log Generator](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_logGenerator)
-##### [Search Fortinet](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_Search-Fortinet)
+#### >> [Log Generator](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_logGenerator)
+##### >> [Search Fortinet](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_Search-Fortinet)
 
 ![safe3_r2_1.0.4_01_search_Fortinet.png](https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_01_search_Fortinet.png)
 ``` shell
