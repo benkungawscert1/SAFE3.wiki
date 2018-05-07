@@ -2,3 +2,7 @@
 ##### >> [Generate and Search Fortinet](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_Search-Fortinet) 
 ##### >> [Generate and Search Cisco](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_Search-Cisco)
 ##### >> [Generate and Search Ubuntu](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_Search-Ubuntu) <img src="https://www.shareicon.net/download/2015/08/04/80048_left.svg" align="top" height="18" width="18"></a>
+
+``` shell
+<158>May 07 14:10:47 safer2 sudo: pam_unix(sudo:auth): authentication failure; logname=austin uid=10010 euid=0 tty=/dev/pts/2 ruser=austin rhost=  user=austin
+```
