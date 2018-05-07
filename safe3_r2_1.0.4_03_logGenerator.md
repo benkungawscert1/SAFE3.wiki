@@ -1,5 +1,8 @@
 
-# [Log Generator](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_logGenerator)
+#### [Log Generator](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_logGenerator)
+##### [Search Fortinet](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_Search-Fortinet)
+
+
 ``` shell
 safe-host@ubuntu:~/log_generator$ python /home/safe-host/log_generator/log_generator.py 10.16.1.122
 ---------------------------------------------------------------------------
