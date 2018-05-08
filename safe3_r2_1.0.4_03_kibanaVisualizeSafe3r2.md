@@ -3,4 +3,4 @@
 #### > [kibana visualize metricbeat-*](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_kibanaVisualizeMetricbeat)
 
 #### > [kibana visualize safe3r2-*](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_kibanaVisualizeSafe3r2)<img src="https://www.shareicon.net/download/2015/08/04/80048_left.svg" align="top" height="18" width="18"></a>
-##### >> [Pie](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_kibanaVisualizeMetricbeat-datatable)
+##### >> [Pie](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_kibanaVisualizeMetricbeat-pie)
