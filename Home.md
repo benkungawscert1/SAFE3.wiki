@@ -20,7 +20,10 @@
 [https://github.com/benkungawscert1/SAFE3/wiki/disk_partition](https://github.com/benkungawscert1/SAFE3/wiki/disk_partition)
 
 ### SAFE3 R2 Discovery
-rawlog: "safe3r2_alert"
+#### rawlog: "safe3r2_alert"
+```shell
+<40> safe3r2:time=2018/05/09 15:30:14,msg=SAFE3.0R2-redis service is not running,level=error,safe3r2_alert=yes
+````
 
 ### SAFE3.0R2 Wiki
 [SAFE3.0R2_Operating_Instruction](https://10.20.201.33/xwiki/bin/view/SAFE3_v2/SAFE3_R2_Operating_Instruction)
