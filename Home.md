@@ -19,9 +19,6 @@
 ### SAFE3 R2 Installation
 [https://github.com/benkungawscert1/SAFE3/wiki/disk_partition](https://github.com/benkungawscert1/SAFE3/wiki/disk_partition)
 
-
-[https://10.20.201.33/xwiki/bin/view/SAFE3_v2/SAFE3_R2_Operating_Instruction](https://10.20.201.33/xwiki/bin/view/SAFE3_v2/SAFE3_R2_Operating_Instruction)
-
 ### SAFE3.0R2 Wiki
 [SAFE3.0R2_Operating_Instruction](https://10.20.201.33/xwiki/bin/view/SAFE3_v2/SAFE3_R2_Operating_Instruction)
 
