@@ -7,5 +7,8 @@
 ![https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_01_safe3r2_bar_nxlog_2008r2.png](https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_01_safe3r2_bar_nxlog_2008r2.png)
 
 #### bar Metrics field & Buckets field
-![https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_01_safe3r2_pie_Fortinet_metricsBuckets.png](https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_01_safe3r2_pie_Fortinet_metricsBuckets.png)
-
+Metrics Aggregation >> Count
+buckets Aggregation >> Filters
+Filters...1 Service_Control_Manager
+Filters...1 Microsoft-Windows-CAPI2
+Filters...1 Microsoft-Windows-Security-Auditing
