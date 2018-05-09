@@ -6,3 +6,7 @@
 #### > [Log Generator](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_logGenerator)
 #### > [kibana visualize metricbeat-*](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_kibanaVisualizeMetricbeat)
 #### > [kibana visualize safe3r2-*](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_kibanaVisualizeSafe3r2)
+
+
+##### Home (Default dashboard without EPS)
+![https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_01_home_default_page_without_eps.png](https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_01_home_default_page_without_eps.png)
