@@ -25,3 +25,4 @@ safe-host@ubuntu:~/log_generator$ python /home/safe-host/log_generator/log_gener
 
 ### Tipping Point 入侵預防系統
 #### rawlog:"TippingPoint"
+#### -rawlog:"TippingPoint"
