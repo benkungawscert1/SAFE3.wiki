@@ -18,11 +18,7 @@
 
 ### [SAFE3 R2 Discovery](https://github.com/benkungawscert1/SAFE3/wiki/safe3r2_discovery)
 
-#### rawlog: "safe3r2_alert"
-```shell
-<40> safe3r2:time=2018/05/09 15:30:14,msg=SAFE3.0R2-redis service is not running,level=error,safe3r2_alert=yes
-````
-#### -rawlog: "TippingPoint"
+
 #### SAFE3 R2 General Operation
 
 |<a href="https://github.com/benkungawscert1/SAFE3/wiki"><img src="https://github.com/benkungawscert1/webhook1/blob/master/home.png" align="top" height="18" width="18"> Generic</a>  | Search&Dashboard |Report&Alert |Config&System   |
