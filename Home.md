@@ -24,6 +24,7 @@
 | Host           | Path             |Account     | Password|
 | ---            | ---              |---         | ---     |
 | 10.16.1.100    | samba_user1      |samba_user1 | samba_user1|
+https://codingbee.net/tutorials/rhce/samba-set-up-cifs-server-on-centos-7
 
 ### [SAFE3 R2 Discovery](https://github.com/benkungawscert1/SAFE3/wiki/safe3r2_discovery)
 
