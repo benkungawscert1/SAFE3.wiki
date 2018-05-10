@@ -4,7 +4,7 @@
 ## >>>My SAFE3 R2>>>
 
 #### Issues
-##### [issue_safe3_r2_1.0.4_03](https://github.com/benkungawscert1/SAFE3/wiki/issue_safe3_r2_1.0.4_03)
+##### >>>[issue_safe3_r2_1.0.4_03](https://github.com/benkungawscert1/SAFE3/wiki/issue_safe3_r2_1.0.4_03)
 #### Versions
 ##### safe3_r2_1.0.4_01
 #####  [safe3_r2_1.0.4_03](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03)
