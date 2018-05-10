@@ -11,3 +11,6 @@ _exists_:metricset.name
 rawlog : "safe3r2_eps=yes" AND -rawlog : "eps=0"
 ```
 
+## Reference
+
+### [Query String Query](https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-query-string-query.html#query-string-syntax)
