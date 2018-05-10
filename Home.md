@@ -23,7 +23,7 @@
 
 | Host           | Path             |Account     | Password|
 | ---            | ---              |---         | ---     |
-| 10.16.1.100    | samba_user1      |samba_user1 | samba_user1|
+| 10.16.1.100    | /bckp_storage      |samba_user1 | samba_user1|
 
 https://codingbee.net/tutorials/rhce/samba-set-up-cifs-server-on-centos-7
 
