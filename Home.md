@@ -1,7 +1,7 @@
 
 <a href="https://github.com/benkungawscert1/SAFE3/wiki"><img src="https://github.com/benkungawscert1/webhook1/blob/master/home.png" align="top" height="18" width="18">SAFE3 Home</a>
 ***
-### >>>My SAFE3 R2>>>
+## >>>My SAFE3 R2>>>
 
 #### Issues
 ##### [issue_safe3_r2_1.0.4_03](https://github.com/benkungawscert1/SAFE3/wiki/issue_safe3_r2_1.0.4_03)
@@ -34,7 +34,7 @@
 [SAFE3.0R2_Operating_Instruction](https://10.20.201.33/xwiki/bin/view/SAFE3_v2/SAFE3_R2_Operating_Instruction)
 
 ***
-### >>>My SAFE3 R1>>>
+## >>>My SAFE3 R1>>>
 
 
 N/A
