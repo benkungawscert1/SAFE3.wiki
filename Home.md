@@ -13,19 +13,6 @@
 ####  >>>[4985: The state of a transaction has changed](https://www.ultimatewindowssecurity.com/securitylog/encyclopedia/event.aspx?eventID=4985)
 
 ###  [SAFE3 R2 Installation](https://github.com/benkungawscert1/SAFE3/wiki/safe3r2_installation)
-[https://github.com/benkungawscert1/SAFE3/wiki/disk_partition](https://github.com/benkungawscert1/SAFE3/wiki/disk_partition)
-#### NFS
-| Store Device   | NFS connect              |
-| ---            | ---                      |
-| NFS            | 10.16.1.101:/mnt/nfsshare|
-
-#### CIFS
-
-| Host           | Path             |Account     | Password|
-| ---            | ---              |---         | ---     |
-| 10.16.1.100    | /bckp_storage      |samba_user1 | samba_user1|
-
-https://codingbee.net/tutorials/rhce/samba-set-up-cifs-server-on-centos-7
 
 ### [SAFE3 R2 Discovery](https://github.com/benkungawscert1/SAFE3/wiki/safe3r2_discovery)
 
