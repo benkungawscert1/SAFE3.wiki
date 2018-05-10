@@ -2,13 +2,13 @@
 ### SAF3 R2 disk partition
 ![https://github.com/benkungawscert1/webhook1/blob/master/safe_r2_diskPartition.png](https://github.com/benkungawscert1/webhook1/blob/master/safe_r2_diskPartition.png)
 
-#### SAFE3 BACKUP/Restore
-### NFS
+### SAFE3 BACKUP/Restore
+#### NFS
 | Store Device   | NFS connect              |
 | ---            | ---                      |
 | NFS            | 10.16.1.101:/mnt/nfsshare|
 
-### CIFS
+#### CIFS
 
 | Host           | Path             |Account     | Password|
 | ---            | ---              |---         | ---     |
