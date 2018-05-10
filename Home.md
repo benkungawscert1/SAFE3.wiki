@@ -4,7 +4,7 @@
 ## >>>My SAFE3 R2>>>
 ### *Issues found
 ##### >>> [issue_safe3_r2_1.0.4_03](https://github.com/benkungawscert1/SAFE3/wiki/issue_safe3_r2_1.0.4_03)
-### image testing  
+### *Image testing  
 #### >>> safe3_r2_1.0.4_01
 #### >>> [safe3_r2_1.0.4_03](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03)
 
