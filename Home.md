@@ -7,14 +7,11 @@
 ### *SAFE3 R2 Image testing  
 #### >>> safe3_r2_1.0.4_01
 #### >>> [safe3_r2_1.0.4_03](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03)
-
+###  [SAFE3 R2 Installation](https://github.com/benkungawscert1/SAFE3/wiki/safe3r2_installation)
+### [SAFE3 R2 Discovery](https://github.com/benkungawscert1/SAFE3/wiki/safe3r2_discovery)
 ### *Windows Security Log Event ID
 ####  >>>[4673: A privileged service was called](https://www.ultimatewindowssecurity.com/securitylog/encyclopedia/event.aspx?eventID=46733)
 ####  >>>[4985: The state of a transaction has changed](https://www.ultimatewindowssecurity.com/securitylog/encyclopedia/event.aspx?eventID=4985)
-
-###  [SAFE3 R2 Installation](https://github.com/benkungawscert1/SAFE3/wiki/safe3r2_installation)
-
-### [SAFE3 R2 Discovery](https://github.com/benkungawscert1/SAFE3/wiki/safe3r2_discovery)
 
 
 #### SAFE3 R2 General Operation
