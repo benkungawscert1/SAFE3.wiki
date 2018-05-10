@@ -16,8 +16,7 @@
 ### SAFE3 R2 Installation
 [https://github.com/benkungawscert1/SAFE3/wiki/disk_partition](https://github.com/benkungawscert1/SAFE3/wiki/disk_partition)
 
-### SAFE3 R2 Discovery
-[https://github.com/benkungawscert1/SAFE3/wiki/safe3r2_discovery](https://github.com/benkungawscert1/SAFE3/wiki/safe3r2_discovery)
+### [SAFE3 R2 Discovery](https://github.com/benkungawscert1/SAFE3/wiki/safe3r2_discovery)
 
 #### rawlog: "safe3r2_alert"
 ```shell
