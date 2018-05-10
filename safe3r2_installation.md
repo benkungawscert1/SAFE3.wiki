@@ -12,5 +12,5 @@
 | ---            | ---              |---         | ---     |
 | 10.16.1.100    | /bckp_storage      |samba_user1 | samba_user1|
 #### Reference 
- 
+* for CIFS 
 [samba-set-up-cifs-server-on-centos-7](https://codingbee.net/tutorials/rhce/samba-set-up-cifs-server-on-centos-7)
