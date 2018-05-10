@@ -14,6 +14,16 @@
 
 ### SAFE3 R2 Installation
 [https://github.com/benkungawscert1/SAFE3/wiki/disk_partition](https://github.com/benkungawscert1/SAFE3/wiki/disk_partition)
+#### NFS
+| Store Device   | NFS connect              |
+| ---            | ---                      |
+| NFS            | 10.16.1.101:/mnt/nfsshare|
+
+#### CIFS
+
+| Host           | Path             |Account     | Password|
+| ---            | ---              |---         | ---     |
+| 10.16.1.100    | samba_user1      |samba_user1 | samba_user1|
 
 ### [SAFE3 R2 Discovery](https://github.com/benkungawscert1/SAFE3/wiki/safe3r2_discovery)
 
