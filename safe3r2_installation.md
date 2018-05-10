@@ -7,9 +7,7 @@
 | Store Device   | NFS connect              |
 | ---            | ---                      |
 | NFS            | 10.16.1.101:/mnt/nfsshare|
-
 #### CIFS
-
 | Host           | Path             |Account     | Password|
 | ---            | ---              |---         | ---     |
 | 10.16.1.100    | /bckp_storage      |samba_user1 | samba_user1|
