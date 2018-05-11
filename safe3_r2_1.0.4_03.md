@@ -5,8 +5,7 @@
 #### > [Home](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_navigation_home)
 #### > [Search](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_navigation_search)
 ##### &nbsp; &nbsp; &nbsp;[ [metricbeat-*](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_kibanaVisualizeMetricbeat) | [safe3r2-*](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_kibanaVisualizeSafe3r2)|[restored-safe3r2-*](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_kibanaVisualizeRestored-safe3r2) ]
-#### > [Dashboard>>Visualize
-](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_navigation_Dashboard_Visualize)
+#### > [Dashboard>>Visualize](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_navigation_Dashboard_Visualize)
 ***
 
 #### Search Tipping Point 
