@@ -12,7 +12,7 @@
 
 
 
-#### Data Type
+#### Visualization type
 ##### >> [Data table](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_kibanaVisualizeMetricbeat-datatable)
 ##### >> [Metrics](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_kibanaVisualizeMetricbeat-metrics)
 
