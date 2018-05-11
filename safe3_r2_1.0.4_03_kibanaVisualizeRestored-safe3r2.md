@@ -12,6 +12,8 @@
 
 #### Howto
 ![https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_03_restored-safe3r2_by_RestoreData.png](https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_03_restored-safe3r2_by_RestoreData.png)
+##### Check 'Restore List'
+
 #### Discovery String
 ##### _index:restored-safe3r2-2018.05.10
 ![https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_03_search_kwyword_restored-safe3r2-2018.05.10.png](https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_03_search_kwyword_restored-safe3r2-2018.05.10.png)
