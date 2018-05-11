@@ -1,0 +1,7 @@
+
+
+### [issue] 系統/任務狀態 名稱顯示為CIFS備份保留數 應為任務名稱
+* 名稱顯示畫面
+![https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_01_issue004_tasklName_typo_by_scheduling.png](https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_01_issue004_tasklName_typo_by_scheduling.png)
+* 排程設定畫面
+![https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_01_issue004_backupPolicy_configuration.png](https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_01_issue004_backupPolicy_configuration.png)
