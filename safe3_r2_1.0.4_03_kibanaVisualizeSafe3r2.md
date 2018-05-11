@@ -15,7 +15,3 @@
 ![https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_03_search_keyword_safe3r2_msft_security_auditing.png](https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_03_search_keyword_safe3r2_msft_security_auditing.png)
 
 
-#### Visualization type
-##### >> [Pie](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_kibanaVisualizeMetricbeat-pie)
-##### >> [bar](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_kibanaVisualizesafe3r2-bar-nxlog)
-
