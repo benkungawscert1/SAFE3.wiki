@@ -5,7 +5,7 @@
 |[#001](https://github.com/benkungawscert1/SAFE3/wiki/issue_safe3_r2_1.0.4_03_i_001)| safe3r2_eps field has no value|            |
 |[#002](https://github.com/benkungawscert1/SAFE3/wiki/issue_safe3_r2_1.0.4_03_i_002)| 系統/任務狀態 名稱顯示為CIFS備份保留數 應為任務名稱|            |
 |[#003](https://github.com/benkungawscert1/SAFE3/wiki/issue_safe3_r2_1.0.4_03_i_003)| 使用預設搜尋 System-SAFE3R2-EPS_by_host 無結果 rawlog可見 safe3r2_eps欄位值 |
-|[#004](https://github.com/benkungawscert1/SAFE3/wiki/issue_safe3_r2_1.0.4_03_i_004)| 備份排程中備份保留數不一致時 兩者備份系統設定及備份資料 會被下一個排程清除資料|
+|[#004](https://github.com/benkungawscert1/SAFE3/wiki/issue_safe3_r2_1.0.4_03_i_004)| 備份排程中備份保留不一致時: "備份系統設定"及"備份資料"的資料 會被下一個排程清除資料|
 
 
 
