@@ -4,9 +4,7 @@
 |--- | ---                               | --             |
 |[#001](https://github.com/benkungawscert1/SAFE3/wiki/issue_safe3_r2_1.0.4_03_i_001)| safe3r2_eps field has no value|            |
 
-### [issue] safe3r2_eps field has no value 
 
-![https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_01_tagIssue_safe3r2_eps.png](https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_01_tagIssue_safe3r2_eps.png)
 
 ### [issue] 系統/任務狀態 名稱顯示為CIFS備份保留數 應為任務名稱
 * 名稱顯示畫面
