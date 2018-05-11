@@ -10,5 +10,5 @@
 
 ***
 ### [issue]備份排程中備份保留不一致時: "備份系統設定"及"備份資料"的資料 會被較小“備份保留”設定 清除資料
-* 
+* 設定畫面 
 ![https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_01_issue005_backupRetention.png](https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_01_issue005_backupRetention.png)
