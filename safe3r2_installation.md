@@ -15,6 +15,6 @@
 #### FTP
 | Host           | Path             |Account     | Password|
 | ---            | ---              |---         | ---     |
-| ftp.drivehq.com    | /wwwhome      |safeftp01| safeftp01|
+| ftp.drivehq.com    | /wwwhome/safe3      |safeftp01| safeftp01|
 
 
