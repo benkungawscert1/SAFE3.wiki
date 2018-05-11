@@ -10,6 +10,8 @@
 ##### &nbsp; &nbsp; &nbsp;[ [metricbeat-*](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_kibanaVisualizeMetricbeat) | [safe3r2-*](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_kibanaVisualizeSafe3r2)|[restored-safe3r2-*](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_kibanaVisualizeRestored-safe3r2)<img src="https://www.shareicon.net/download/2015/08/04/80048_left.svg" align="top" height="18" width="18"></a> ]
 ***
 
+#### Howto
+![https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_03_restored-safe3r2_by_RestoreData.png](https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_03_restored-safe3r2_by_RestoreData.png)
 #### Discovery String
 ##### _index:restored-safe3r2-2018.05.10
 ![https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_03_search_kwyword_restored-safe3r2-2018.05.10.png](https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_03_search_kwyword_restored-safe3r2-2018.05.10.png)
