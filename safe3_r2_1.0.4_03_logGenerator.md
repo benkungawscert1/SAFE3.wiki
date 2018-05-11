@@ -9,14 +9,6 @@
 ##### &nbsp; &nbsp; &nbsp;[ [metricbeat-*](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_kibanaVisualizeMetricbeat) | [safe3r2-*](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_kibanaVisualizeSafe3r2)|[restored-safe3r2-*](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_kibanaVisualizeRestored-safe3r2) ]
 ***
 
-
-
-
-
-
-
-
-
 ``` shell
 safe-host@ubuntu:~/log_generator$ python /home/safe-host/log_generator/log_generator.py 10.16.1.122
 ---------------------------------------------------------------------------
@@ -27,7 +19,3 @@ safe-host@ubuntu:~/log_generator$ python /home/safe-host/log_generator/log_gener
 | [E] Exchange                       |                                    |
 ---------------------------------------------------------------------------
 ```
-
-### Tipping Point 入侵預防系統
-#### rawlog:"TippingPoint"
-#### -rawlog:"TippingPoint"
