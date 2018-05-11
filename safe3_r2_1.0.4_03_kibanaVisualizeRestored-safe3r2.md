@@ -10,3 +10,5 @@
 ##### &nbsp; &nbsp; &nbsp;[ [metricbeat-*](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_kibanaVisualizeMetricbeat) | [safe3r2-*](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_kibanaVisualizeSafe3r2)|[restored-safe3r2-*](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_kibanaVisualizeRestored-safe3r2)<img src="https://www.shareicon.net/download/2015/08/04/80048_left.svg" align="top" height="18" width="18"></a> ]
 ***
 
+#### Discovery String
+##### -_index:restored-safe3r2-2018.05.10
