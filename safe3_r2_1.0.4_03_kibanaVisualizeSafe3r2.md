@@ -11,6 +11,6 @@
 ***
 
 
-##### >> [Metricbeat* / Pie /](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_kibanaVisualizeMetricbeat-pie)
-##### >> [safe3r2-* / bar / win2008r2 nxlog](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_kibanaVisualizesafe3r2-bar-nxlog)
+##### >> [Pie](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_kibanaVisualizeMetricbeat-pie)
+##### >> [bar](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_kibanaVisualizesafe3r2-bar-nxlog)
 
