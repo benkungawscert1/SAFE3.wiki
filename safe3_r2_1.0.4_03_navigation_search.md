@@ -12,3 +12,7 @@
 ##### &nbsp; &nbsp; &nbsp;[ [Data table](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_kibanaVisualizeMetricbeat-datatable)|[Metrics](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_kibanaVisualizeMetricbeat-metrics)|[Pie](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_kibanaVisualizeMetricbeat-pie) |[Bar](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_kibanaVisualizesafe3r2-bar-nxlog)]
 
 ***
+
+
+
+![https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_03_safe3r2_Search_function_highlight.png](https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_03_safe3r2_Search_function_highlight.png)
