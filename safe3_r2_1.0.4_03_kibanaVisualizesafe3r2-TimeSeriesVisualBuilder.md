@@ -5,9 +5,9 @@
 #### > [Home](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_navigation_home)
 #### > [Search](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_navigation_search)
 ##### &nbsp; &nbsp; &nbsp;[ [metricbeat-*](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_kibanaVisualizeMetricbeat) | [safe3r2-*](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_kibanaVisualizeSafe3r2)|[restored-safe3r2-*](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_kibanaVisualizeRestored-safe3r2) ]
-#### > [Dashboard>>Visualize](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_navigation_Dashboard_Visualize)<img src="https://www.shareicon.net/download/2015/08/04/80048_left.svg" align="top" height="18" width="18"></a>
+#### > [Dashboard>>Visualize](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_navigation_Dashboard_Visualize)
 ##### &nbsp; &nbsp; &nbsp;[ [Data table](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_kibanaVisualizeMetricbeat-datatable)|[Metrics](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_kibanaVisualizeMetricbeat-metrics)|[Pie](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_kibanaVisualizeMetricbeat-pie) |[Bar](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_kibanaVisualizesafe3r2-bar-nxlog)]
-##### &nbsp; &nbsp; &nbsp;[ Visual Builder [Time Series](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_kibanaVisualizesafe3r2-TimeSeriesVisualBuilder)]
+##### &nbsp; &nbsp; &nbsp;[ Visual Builder [Time Series](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_kibanaVisualizesafe3r2-TimeSeriesVisualBuilder)<img src="https://www.shareicon.net/download/2015/08/04/80048_left.svg" align="top" height="18" width="18"></a>]
 
 #### > [Alert](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_navigation_Alert)
 ##### &nbsp; &nbsp; &nbsp;[ [Management](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_navigation_AlertManagement)|[Event](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_navigation_AlertEvent) ]
