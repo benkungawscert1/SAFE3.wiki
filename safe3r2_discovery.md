@@ -3,6 +3,7 @@
 ### metricbeat-*
 ``` shell
 _exists_:metricset.name
+_exists_:system.cpu.user.pct
 ```
 
 
