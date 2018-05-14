@@ -22,3 +22,5 @@
 
 * Ref
 ### [Time Series Visual Builder in Kibana](https://www.youtube.com/watch?v=CNR-4kZ6v_E)
+### [Time Series Visual Builder in Kibana Part2](https://www.youtube.com/watch?v=CvorsH3x7Z8)
+
