@@ -10,3 +10,8 @@
 |[>>#0514003](https://github.com/benkungawscert1/SAFE3/wiki/issue_safe3_r2_1.0.4_03_i_0514003)|告警事件列表的等級 與rawlog等級不一致 |N/A|
 
 ***
+### 告警事件列表 
+
+![https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_03_issue0514003_AlertEventList_Level.png](https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_03_issue0514003_AlertEventList_Level.png)
+### rawlog
+![https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_03_issue0514003_rawlog_level.png](https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_03_issue0514003_rawlog_level.png) 
