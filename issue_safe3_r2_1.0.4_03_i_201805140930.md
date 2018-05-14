@@ -9,5 +9,5 @@
 |[#201805140930](https://github.com/benkungawscert1/SAFE3/wiki/issue_safe3_r2_1.0.4_03_i_201805140930)|備份失敗（Hard disk is low on disk space）, 任務狀態: 仍顯示成功|N/A|
 
 [issue]備份失敗（Hard disk is low on disk space）, 任務狀態: 仍顯示成功
-*
+*結果畫面 
 ![https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_01_issue201805140930_TaskStatusShowSuccess_butResultIsFail.png](https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_01_issue201805140930_TaskStatusShowSuccess_butResultIsFail.png)
