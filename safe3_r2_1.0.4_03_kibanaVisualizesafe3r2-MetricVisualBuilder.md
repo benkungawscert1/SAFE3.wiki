@@ -26,3 +26,7 @@
 
 ### Setting Data
 ![https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_03_safe3r2_visualBuild_Metric_Setting_Data.png](https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_03_safe3r2_visualBuild_Metric_Setting_Data.png)
+
+
+### Panel Options
+![https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_03_safe3r2_visualBuild_Metric_Setting_PanelOptions.png](https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_03_safe3r2_visualBuild_Metric_Setting_PanelOptions.png)
