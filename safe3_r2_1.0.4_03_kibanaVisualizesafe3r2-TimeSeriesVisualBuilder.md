@@ -22,3 +22,6 @@
 ![https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_03_safe3r2_visualBuild_TimeSeries_chart.png](https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_03_safe3r2_visualBuild_TimeSeries_chart.png)
 #### Setting Metric
 ![https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_03_safe3r2_visualBuild_TimeSeries_metric.png](https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_03_safe3r2_visualBuild_TimeSeries_metric.png)
+#### Setting Options
+![https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_03_safe3r2_visualBuild_TimeSeries_metric.png](https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_03_safe3r2_visualBuild_TimeSeries_metric.png)
+
