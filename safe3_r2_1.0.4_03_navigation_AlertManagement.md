@@ -17,3 +17,6 @@
 
 ### Alert Management Configuration
 ![https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_01_safe3r2_alertManagement.png](https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_01_safe3r2_alertManagement.png)
+### Save a search form "Search >> Keyword" 
+* name:search_Windows_EventType_AUDIT_FAILURE
+* query string: rawlog:"EventType=AUDIT_FAILURE"
