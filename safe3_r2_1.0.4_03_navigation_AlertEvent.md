@@ -15,4 +15,5 @@
 ***
 
 ### Alert >> Event 
+Search --> search_Windows_EventType_AUDIT_FAILURE 
 ![https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_03_safe3r2_alertEvent_search_Windows_EventType_AUDIT_FAILURE%20is%20trigger.png](https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_03_safe3r2_alertEvent_search_Windows_EventType_AUDIT_FAILURE%20is%20trigger.png)
