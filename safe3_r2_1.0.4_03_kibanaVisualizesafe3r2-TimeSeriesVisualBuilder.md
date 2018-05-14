@@ -13,11 +13,9 @@
 ##### &nbsp; &nbsp; &nbsp;[ [Management](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_navigation_AlertManagement)|[Event](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_navigation_AlertEvent) ]
 #### > [System>>Task Status](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03_navigation_SystemTaskStatus)
 
-
-
-
 ***
 
 
 
 #### Time Series
+![https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_03_safe3r2_visualBuild_TimeSeries_chart.png](https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_03_safe3r2_visualBuild_TimeSeries_chart.png)
