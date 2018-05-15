@@ -11,3 +11,7 @@
 
 ### 報表管理設定畫面
 ![https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_03_issue0515002_setting_Report_Management.png](https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_03_issue0515002_setting_Report_Management.png)
+
+
+### 排程設定畫面
+![https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_03_issue0515002_setting_Report_Schedule.png](https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_03_issue0515002_setting_Report_Schedule.png)
