@@ -6,7 +6,7 @@
 #### &nbsp;&nbsp;&nbsp; [issue_safe3_r2_1.0.4_03](https://github.com/benkungawscert1/SAFE3/wiki/issue_safe3_r2_1.0.4_03)
 ### SAFE3 R2 Image testing  
 #### &nbsp;&nbsp;&nbsp; safe3_r2_1.0.4_01
-#### &nbsp;&nbsp;&nbsp; [safe3_r2_1.0.4_03](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03)
+#### &nbsp;&nbsp;&nbsp; [safe3_r2_1.0.4_03](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03)|[issue](https://github.com/benkungawscert1/SAFE3/wiki/issue_safe3_r2_1.0.4_03)
 ###  [SAFE3 R2 Installation](https://github.com/benkungawscert1/SAFE3/wiki/safe3r2_installation)
 ### [SAFE3 R2 Discovery](https://github.com/benkungawscert1/SAFE3/wiki/safe3r2_discovery)
 ### Windows Security Log Event ID
