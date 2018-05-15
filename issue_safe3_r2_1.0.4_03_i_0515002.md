@@ -6,5 +6,5 @@
 |[>>#0515002](https://github.com/benkungawscert1/SAFE3/wiki/issue_safe3_r2_1.0.4_03_i_0515002)|使用預設搜尋 Wireless-Ruckus-User_Behavior_eDC 無法寄送報告 到“電子郵件” 及手動下載|N/A|
 
 ***
-### Report 
+### 報表管理設定畫面
 ![https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_03_issue0515002_setting_Report_Management.png](https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_03_issue0515002_setting_Report_Management.png)
