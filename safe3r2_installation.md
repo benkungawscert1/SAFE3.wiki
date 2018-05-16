@@ -18,3 +18,41 @@
 | ftp.drivehq.com    | /wwwhome/safe3      |safeftp01| safeftp01|
 
 
+``` cluster
+safe-host@ubuntu2:~$ sudo su - safe-menu
+---------------------------------------------------------------------------
+| Security:                          | Update:                            |
+|   [1] change console password      |   [u] update os                    |
+| Network:                           | Service:                           |
+|   [2] setup your IP Address        |   [e] restart service              |
+| Cluster:                           | Firewall                           |
+|   [c] setting cluster              |   [f] firewall policy              |
+| Tcpdump:                           |                                    |
+|   [t] Tcpdump                      |                                    |
+---------------------------------------------------------------------------
+[x]Exit Shell     [r]Reboot SAFE3.0R2     [s]Shutdown SAFE3.0R2
+
+> c
+set host cluster node name (unique): 122
+set host ip address: 10.16.1.122
+set minmum master node (master_eligible_nodes / 2) + 1: 2
+set cluster host ip address(use , split multiple ipaddress): 10.16.1.122
+set node master [y/n]: y
+set number of shards: 3
+set number of replicas: 3
+safe3-engine restart
+---------------------------------------------------------------------------
+| Security:                          | Update:                            |
+|   [1] change console password      |   [u] update os                    |
+| Network:                           | Service:                           |
+|   [2] setup your IP Address        |   [e] restart service              |
+| Cluster:                           | Firewall                           |
+|   [c] setting cluster              |   [f] firewall policy              |
+| Tcpdump:                           |                                    |
+|   [t] Tcpdump                      |                                    |
+---------------------------------------------------------------------------
+[x]Exit Shell     [r]Reboot SAFE3.0R2     [s]Shutdown SAFE3.0R2
+
+>
+
+```
