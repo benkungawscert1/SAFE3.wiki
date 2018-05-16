@@ -10,6 +10,7 @@ _exists_:system.cpu.user.pct
 ### safe3r2-*
 ``` shell
 rawlog : "safe3r2_eps=yes" AND -rawlog : "eps=0"
+rawlog : "safe3r2_eps=yes" AND -rawlog : "eps=0"
 rawlog: "safe3r2_alert"
 <40> safe3r2:time=2018/05/09 15:30:14,msg=SAFE3.0R2-redis service is not running,level=error,safe3r2_alert=yes
 
