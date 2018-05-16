@@ -15,6 +15,7 @@ safe-host@ubuntu2:~$ curl safe3r2:safe3r2pw@192.168.250.10:9200/_cat/indices
 
 
 curl -XPOST safe3r2:safe3r2pw@192.168.250.10:9200/safe3r2-2018.05.15/_open
+curl -XPOST safe3r2:safe3r2pw@192.168.250.10:9200/.ui/_open
 https://elasticsearch.cn/question/2158
 
 
