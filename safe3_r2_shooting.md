@@ -4,6 +4,16 @@
 ![https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_03_issue0515003_kibana_status_page_breakdown.png](https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_03_issue0515003_kibana_status_page_breakdown.png)
 
 ``` shooting command
+safe-host@ubuntu2:~$ curl safe3r2:safe3r2pw@192.168.250.10:9200/_cat/indices
+ close metricbeat-2018.05.16 fJVyNeMtSKioUNlRDFzv0g
+ close safe3r2-2018.05.09    G6dsTUz3Styaxzan-rf_YA
+ close metricbeat-2018.05.09 JxePrma6QISWlt7HzzlRbQ
+ close .ui                   h7ZGO0W1TIeD0eu8lovbCg
+ close safe3r2-2018.05.16    h09GfDVFSLiy0RhGeGiglw
+ close safe3r2-2018.04.02    cATr8qnNQGeZ8lgzznDp6A
+
+
+
 curl -XPOST safe3r2:safe3r2pw@192.168.250.10:9200/safe3r2-2018.05.15/_open
 https://elasticsearch.cn/question/2158
 
