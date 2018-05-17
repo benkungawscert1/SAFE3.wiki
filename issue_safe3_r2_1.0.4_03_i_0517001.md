@@ -7,4 +7,5 @@
 |[>>#0517001](https://github.com/benkungawscert1/SAFE3/wiki/issue_safe3_r2_1.0.4_03_i_0517001)|還原資料到新建立的Safe3.0 r2  會出現 “index_closed_exception” 在https://ipaddr/kibana_iframe?type=search 頁面|N/A|
 ***
 
-### 報表管理設定畫面
+### 搜尋>>關鍵字 畫面
+![https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_03_issue0515003_kibana_status_page_breakdown.png](https://github.com/benkungawscert1/webhook1/blob/master/safe3_r2_1.0.4_03_issue0515003_kibana_status_page_breakdown.png)
