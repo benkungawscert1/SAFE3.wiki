@@ -28,3 +28,6 @@
 
 
 N/A
+
+## >>>Ubuntu Command>>>
+https://github.com/benkungawscert1/SAFE3/wiki/ubuntu-command[https://github.com/benkungawscert1/SAFE3/wiki/ubuntu-command](https://github.com/benkungawscert1/SAFE3/wiki/ubuntu-command)
