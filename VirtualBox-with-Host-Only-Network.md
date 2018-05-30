@@ -11,7 +11,7 @@
 +----+-------------------------------------------------------+
 | IPv4:10.16.1.50(wireless:edc-wifi)                         |
 | IPv4:192.168.137.1(VirtualBox Host-Only Ethernet Adapter)  |
-| 																		Host-Plateform                           |
+| 		Host-Plateform                               |
 +--------+---------------------------------------------------+
          |
          |
@@ -21,8 +21,9 @@
    |           Guest-Plateform      | 
    +--------------------------------+
 ```
+### check local network ip-address
 
-```shell
+```dos
 C:\Users\1008045>ipconfig
 無線區域網路介面卡 無線網路連線:
 
