@@ -4,23 +4,9 @@
 
 ### VirtualBox
 https://192.168.137.2/
-### SAFE3 Backup/Restore
-#### USB
-[https://askubuntu.com/questions/37767/how-to-access-a-usb-flash-drive-from-the-terminal](https://askubuntu.com/questions/37767/how-to-access-a-usb-flash-drive-from-the-terminal)
-#### NFS
-| Store Device   | NFS connect              |
-| ---            | ---                      |
-| NFS            | 10.16.1.101:/mnt/nfsshare|
-#### CIFS
-| Host           | Path             |Account     | Password|
-| ---            | ---              |---         | ---     |
-| 10.16.1.100    | /bckp_storage      |samba_user1 | samba_user1|
-#### Reference CIFS [samba-set-up-cifs-server-on-centos-7](https://codingbee.net/tutorials/rhce/samba-set-up-cifs-server-on-centos-7)
-#### FTP
-| Host           | Path             |Account     | Password|
-| ---            | ---              |---         | ---     |
-| ftp.drivehq.com    | /wwwhome/safe3      |safeftp01| safeftp01|
+### Support Storages
 
+[https://github.com/benkungawscert1/SAFE3/wiki/safe3r2_suport_storages](https://github.com/benkungawscert1/SAFE3/wiki/safe3r2_suport_storages)
 
 ``` cluster
 safe-host@ubuntu2:~$ sudo su - safe-menu
