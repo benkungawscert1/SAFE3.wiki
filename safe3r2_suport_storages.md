@@ -1,0 +1,1 @@
+safe3r2_suport_storages
