@@ -6,9 +6,9 @@
 #### *  AWS
 #### *  GCP
 
-### [Support Storages](https://github.com/benkungawscert1/SAFE3/wiki/safe3r2_suport_storages)
-
-``` cluster
+### * [Support Storages](https://github.com/benkungawscert1/SAFE3/wiki/safe3r2_suport_storages)
+### * Cluster 
+``` 
 safe-host@ubuntu2:~$ sudo su - safe-menu
 ---------------------------------------------------------------------------
 | Security:                          | Update:                            |
