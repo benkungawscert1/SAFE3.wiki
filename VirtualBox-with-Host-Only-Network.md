@@ -6,6 +6,13 @@
 ### check local network ip-address
 ```
 C:\Users\1008045>ipconfig
+無線區域網路介面卡 無線網路連線:
+
+   連線特定 DNS 尾碼 . . . . . . . . : aceredc.com
+   連結-本機 IPv6 位址 . . . . . . . : fe80::bd5e:4977:649e:1b41%14
+   IPv4 位址 . . . . . . . . . . . . : 10.16.1.50
+   子網路遮罩 . . . . . . . . . . . .: 255.255.255.0
+   預設閘道 . . . . . . . . . . . . .: 10.16.1.254
 
 乙太網路卡 VirtualBox Host-Only Network:
 
