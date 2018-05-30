@@ -65,3 +65,5 @@ eth0 Network setting is:
                 gateway 192.168.137.1
 
 ```
+
+[https://blogs.oracle.com/scoter/networking-in-virtualbox-v2](https://blogs.oracle.com/scoter/networking-in-virtualbox-v2)
