@@ -14,3 +14,27 @@ C:\Users\1008045>ipconfig
    子網路遮罩 . . . . . . . . . . . .: 255.255.255.0
    預設閘道 . . . . . . . . . . . . .:
 ```
+```
+---------------------------------------------------------------------------
+| Security:                          | Update:                            |
+|   [1] change console password      |   [u] update os                    |
+| Network:                           | Service:                           |
+|   [2] setup your IP Address        |   [e] restart service              |
+| Cluster:                           | Firewall                           |
+|   [c] setting cluster              |   [f] firewall policy              |
+| Tcpdump:                           | Hostname:                          |
+|   [t] Tcpdump                      |   [h] Hostname change              |
+|                                    | Empty index:                       |
+|                                    |   [ei] Empty Index                 |
+---------------------------------------------------------------------------
+[x]Exit Shell     [r]Reboot SAFE3.0R2     [s]Shutdown SAFE3.0R2
+
+> 2
+eth0 Network setting is:
+        allow-hotplug eth0
+        iface eth0 inet static
+                address 192.168.137.2
+                netmask 255.255.255.0
+                gateway 192.168.137.1
+
+```
