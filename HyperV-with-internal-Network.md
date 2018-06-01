@@ -109,6 +109,7 @@ ip          heap.percent ram.percent cpu load_1m load_5m load_15m node.role mast
 192.168.1.2            6          96  41    1.59    2.35     1.79 mdi       *      c1
 ```
 ####  Cluster index check
+```
 safe-host@c1:~$ curl -XGET 'http://safe3r2:safe3r2pw@192.168.250.10:9200/_cat/indices?v'
 health status index                 uuid                   pri rep docs.count docs.deleted store.size pri.store.size
 green  open   .ui                   h7ZGO0W1TIeD0eu8lovbCg   1   1         59            2      313kb        156.5kb
@@ -119,3 +120,4 @@ green  open   metricbeat-2018.06.02 qSkOTujVSJmJoifWErEMwQ   5   1       8150   
 green  open   safe3r2-2018.06.01    K9VdrKCnSKW6x4EpOwgWUQ   1   1      37247            0    136.7mb         68.3mb
 green  open   safe3r2-2018.05.29    _y3ruuKATvWd4QN-7xa12g   1   1          1            0     17.3kb          8.6kb
 green  open   metricbeat-2018.05.31 xOCRDzRmQdaETbIPj20RCQ   5   1      72000            0     34.4mb         17.2mb
+```
