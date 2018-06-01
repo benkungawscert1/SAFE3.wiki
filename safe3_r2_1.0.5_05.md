@@ -2,4 +2,5 @@
 
 ***
 ###  * [SAFER2-872](https://github.com/benkungawscert1/SAFE3/wiki/SAFER2-872)
-[http://10.20.201.33/jira/browse/SAFER2-872](http://10.20.201.33/jira/browse/SAFER2-872)
+#### [http://10.20.201.33/jira/browse/SAFER2-872](http://10.20.201.33/jira/browse/SAFER2-872)
+#### License新UI - 顯示本機的UUID及Mac，檔案下載，並增加線上更新
