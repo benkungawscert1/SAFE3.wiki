@@ -7,4 +7,4 @@
 #### *  AWS
 #### *  GCP
 
-### * [Support Storages](https://github.com/benkungawscert1/SAFE3/wiki/safe3r2_suport_storages)
+### * [Support Storage type](https://github.com/benkungawscert1/SAFE3/wiki/safe3r2_suport_storages)
