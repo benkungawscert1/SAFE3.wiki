@@ -101,3 +101,11 @@ set number of replicas: 1
 safe3-engine restart
 
 ```
+####  Cluster node check
+```
+safe-host@c1:~$ curl -XGET 'http://safe3r2:safe3r2pw@192.168.250.10:9200/_cat/nodes?v'
+ip          heap.percent ram.percent cpu load_1m load_5m load_15m node.role master name
+192.168.1.3            4          97  99    5.17    2.79     1.69 mdi       -      c22
+192.168.1.2            6          96  41    1.59    2.35     1.79 mdi       *      c1
+```
+
