@@ -22,3 +22,6 @@
 
 
 ### safe3r2 cluster setting
+| safe3r2_iso          | Status      |
+| ---                  | ---         |
+| safe3_r2_1.0.4_05    | OK          |
