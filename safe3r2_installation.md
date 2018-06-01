@@ -3,7 +3,7 @@
 ![https://github.com/benkungawscert1/webhook1/blob/master/safe_r2_diskPartition.png](https://github.com/benkungawscert1/webhook1/blob/master/safe_r2_diskPartition.png)
 ### Support Installation metheods
 #### *  [VirtualBox with Host-Only Network](https://github.com/benkungawscert1/SAFE3/wiki/VirtualBox-with-Host-Only-Network)
-#### *  [Hyper-v with Internal Network +safe3 clustering](https://github.com/benkungawscert1/SAFE3/wiki/HyperV-with-internal-Network)
+#### *  [Hyper-v with Internal Network::2 nodes safe3r2 clustering](https://github.com/benkungawscert1/SAFE3/wiki/HyperV-with-internal-Network)
 #### *  AWS
 #### *  GCP
 
