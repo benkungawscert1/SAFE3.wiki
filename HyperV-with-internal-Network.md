@@ -133,3 +133,38 @@ green  open   safe3r2-2018.05.29    _y3ruuKATvWd4QN-7xa12g   1   1          1   
 green  open   metricbeat-2018.05.31 xOCRDzRmQdaETbIPj20RCQ   5   1      72000            0     34.4mb         17.2mb
 
 ```
+
+#### check elasticsearch.yml
+```
+safe-host@c1:/opt/safe3-elk/elasticsearch_config$ cat elasticsearch.yml
+cluster.name: safe3
+node.name: c1
+bootstrap.memory_lock: true
+network.host: 127.0.0.1
+http.port: 9200
+transport.bind_host: 0.0.0.0
+transport.publish_host: 192.168.1.2
+transport.tcp.port: 9300
+node.master: true
+node.data: true
+path.repo: /opt/safe3_back
+discovery.zen.ping.unicast.hosts: [192.168.1.2]
+discovery.zen.minimum_master_nodes: 1
+
+
+safe-host@c2:/opt/safe3-elk/elasticsearch_config$ cat elasticsearch.yml
+cluster.name: safe3
+node.name: c22
+bootstrap.memory_lock: true
+network.host: 127.0.0.1
+http.port: 9200
+transport.bind_host: 0.0.0.0
+transport.publish_host: 192.168.1.3
+transport.tcp.port: 9300
+node.master: true
+node.data: true
+path.repo: /opt/safe3_back
+discovery.zen.ping.unicast.hosts: [192.168.1.2]
+discovery.zen.minimum_master_nodes: 2
+
+```
