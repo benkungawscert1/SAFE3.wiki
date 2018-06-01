@@ -22,9 +22,9 @@
 
 
 ### safe3r2 version
-| safe3r2_iso          | Status      |
-| ---                  | ---         |
-| safe3_r2_1.0.4_05    | OK          |
+| safe3r2_iso              | Status      |
+| ---                      | ---         |
+| safe3_r2_1.0.4_05.iso    | OK          |
 
 
 ### safe3r2 cluster setting
