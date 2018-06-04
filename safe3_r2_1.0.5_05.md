@@ -16,7 +16,7 @@
 ##### &nbsp;&nbsp;&nbsp;&nbsp;&gt;&gt; [SAFER2-897](http://10.20.201.33/jira/browse/SAFER2-897) (2018-06-01)
 ##### &nbsp;&nbsp;&nbsp;&nbsp;&gt;&gt; [SAFER2-896](http://10.20.201.33/jira/browse/SAFER2-896) (2018-06-01) 
 
-###  * [SAFER2-778](http://10.20.201.33/jira/browse/SAFER2-879) 測試單：已經關單
+###  * [SAFER2-778](http://10.20.201.33/jira/browse/SAFER2-879) 測試單：已經關單 (2018-06-01)
 #### &nbsp;&gt;[License 修正 - 需要修正license parser](http://10.20.201.33/jira/browse/SAFER2-879)
 #### &nbsp;&gt;no bug found
 
