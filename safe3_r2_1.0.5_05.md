@@ -1,8 +1,8 @@
 <a href="https://github.com/benkungawscert1/SAFE3/wiki"><img src="https://github.com/benkungawscert1/webhook1/blob/master/home.png" align="top" height="18" width="18">SAFE3 Home</a> 
 ***
 
-
-###  * [SAFER2-871](https://github.com/benkungawscert1/SAFE3/wiki/SAFER2-871) 測試單：未關單
+<img src="https://https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOd-1QSfFJqiMSl4uSNIxlXf6NKjfydOhQHuK6jv6VIskXgCDN" align="top" height="18" width="18">SAFE3 Home</a> 
+###  * [SAFER2-871](https://github.com/benkungawscert1/SAFE3/wiki/SAFER2-871) 測試單：未關單 
 #### &nbsp;&gt;[報表功能改善：需能自動調整資料區間間距，呈現在長條圖或折線圖](http://10.20.201.33/jira/browse/SAFER2-871)
 
 ###  * [SAFER2-867](http://10.20.201.33/jira/browse/SAFER2-867) 測試單：已經關單 (2018-06-01)
