@@ -5,7 +5,7 @@
 #### [License新UI - 顯示本機的UUID及Mac，檔案下載，並增加線上更新](http://10.20.201.33/jira/browse/SAFER2-872)
 
 ###  * [SAFER2-867](http://10.20.201.33/jira/browse/SAFER2-867) 測試單：已經關單
-#### [與 AWS S3 介接, safe3可以將資料儲存於AWS S3空間](http://10.20.201.33/jira/browse/SAFER2-867)
+#### &gt;[與 AWS S3 介接, safe3可以將資料儲存於AWS S3空間](http://10.20.201.33/jira/browse/SAFER2-867)
 
 ###  * [SAFER2-778](http://10.20.201.33/jira/browse/SAFER2-778) 測試單：已經關單
 #### [License 修正 - 需要修正license parser](http://10.20.201.33/jira/browse/SAFER2-778)
