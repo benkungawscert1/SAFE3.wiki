@@ -1,8 +1,6 @@
 <a href="https://github.com/benkungawscert1/SAFE3/wiki"><img src="https://github.com/benkungawscert1/webhook1/blob/master/home.png" align="top" height="18" width="18">SAFE3 Home</a> 
 
-***
-###  * [SAFER2-872](http://10.20.201.33/jira/browse/SAFER2-872) 測試單：未關單
-#### &nbsp;&gt;[License新UI - 顯示本機的UUID及Mac，檔案下載，並增加線上更新](http://10.20.201.33/jira/browse/SAFER2-872)
+
 
 ###  * [SAFER2-871](https://github.com/benkungawscert1/SAFE3/wiki/SAFER2-871) 測試單：未關單
 #### &nbsp;&gt;[報表功能改善：需能自動調整資料區間間距，呈現在長條圖或折線圖](http://10.20.201.33/jira/browse/SAFER2-871)
@@ -20,5 +18,7 @@
 #### &nbsp;&gt;[License 修正 - 需要修正license parser](http://10.20.201.33/jira/browse/SAFER2-879)
 #### &nbsp;&gt;no bug found
 
-
+***
+###  * [SAFER2-872](http://10.20.201.33/jira/browse/SAFER2-872) 測試單：已經關單 (2018-06-02)
+#### &nbsp;&gt;[License新UI - 顯示本機的UUID及Mac，檔案下載，並增加線上更新](http://10.20.201.33/jira/browse/SAFER2-872)
 
