@@ -1,7 +1,7 @@
 <a href="https://github.com/benkungawscert1/SAFE3/wiki"><img src="https://github.com/benkungawscert1/webhook1/blob/master/home.png" align="top" height="18" width="18">SAFE3 Home</a> | <a href="https://github.com/benkungawscert1/SAFE3/wiki/safe3r2_installation"><img src="http://www.tunerchip.co.uk/return.png" align="top" height="18" width="18">Previous</a>
 
 ***
-
+### Login safe2r2-on-gcp1
 ```
 login as: safe2r2-on-gcp1
 Authenticating with public key "safe2r2-on-gcp1"
@@ -31,9 +31,9 @@ safe2r2-on-gcp1@safe2r2-on-gcp1:~$
 
 ```
 
-
+### su to safe-menu
 ```
-safe2r2-on-gcp1@safe2r2-on-gcp1:~$ sudo su - safe-menu
+
 safe2r2-on-gcp1@safe2r2-on-gcp1:~$ sudo su - safe-menu
 ---------------------------------------------------------------------------
 | Security:                          | Update:                            |
