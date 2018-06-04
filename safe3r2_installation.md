@@ -5,7 +5,7 @@
 #### *  [VirtualBox with Host-Only Network](https://github.com/benkungawscert1/SAFE3/wiki/VirtualBox-with-Host-Only-Network)
 #### *  [Hyper-v with Internal Network::(2 nodes safe3r2 clustering)](https://github.com/benkungawscert1/SAFE3/wiki/HyperV-with-internal-Network)
 #### *  AWS
-#### *  GCP
+#### *  [GCP](https://github.com/benkungawscert1/SAFE3/wiki/gcp)
 ```
 login as: safe2r2-on-gcp1
 Authenticating with public key "safe2r2-on-gcp1"
