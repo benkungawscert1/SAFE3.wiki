@@ -30,3 +30,28 @@ applicable law.
 safe2r2-on-gcp1@safe2r2-on-gcp1:~$
 
 ```
+
+
+```
+safe2r2-on-gcp1@safe2r2-on-gcp1:~$ sudo su - safe-menu
+safe2r2-on-gcp1@safe2r2-on-gcp1:~$ sudo su - safe-menu
+---------------------------------------------------------------------------
+| Security:                          | Update:                            |
+|   [1] change console password      |   [u] update os                    |
+| Network:                           | Service:                           |
+|   [2] setup your IP Address        |   [e] restart service              |
+| Cluster:                           | Firewall                           |
+|   [c] setting cluster              |   [f] firewall policy              |
+| Tcpdump:                           | Hostname:                          |
+|   [t] Tcpdump                      |   [h] Hostname change              |
+| AWS:                               | GCP:                               |
+|   [a] AWS Storage Settings         |  [cp] Create New Partition         |
+|                                    | GCP:                               |
+|                                    |  [mt] Mount GCP new storage        |
+---------------------------------------------------------------------------
+[x]Exit Shell     [r]Reboot SAFE3.0R2     [s]Shutdown SAFE3.0R2
+
+>
+
+
+```
