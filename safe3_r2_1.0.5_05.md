@@ -6,6 +6,9 @@
 
 ###  * [SAFER2-867](http://10.20.201.33/jira/browse/SAFER2-867) 測試單：已經關單
 #### &nbsp;&gt;[與 AWS S3 介接, safe3可以將資料儲存於AWS S3空間](http://10.20.201.33/jira/browse/SAFER2-867)
+#### &nbsp;&gt;bug
+##### &nbsp;&gt;&gt; [http://10.20.201.33/jira/browse/SAFER2-897](http://10.20.201.33/jira/browse/SAFER2-897)
+##### &nbsp;&gt;&gt; [http://10.20.201.33/jira/browse/SAFER2-896](http://10.20.201.33/jira/browse/SAFER2-896)
 
 ###  * [SAFER2-778](http://10.20.201.33/jira/browse/SAFER2-778) 測試單：已經關單
 #### &nbsp;&gt;[License 修正 - 需要修正license parser](http://10.20.201.33/jira/browse/SAFER2-778)
