@@ -1,6 +1,5 @@
 <a href="https://github.com/benkungawscert1/SAFE3/wiki"><img src="https://github.com/benkungawscert1/webhook1/blob/master/home.png" align="top" height="18" width="18">SAFE3 Home</a> 
 ***
-<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOd-1QSfFJqiMSl4uSNIxlXf6NKjfydOhQHuK6jv6VIskXgCDN" align="top" height="28" width="28"></a> 
 
 
 ###  * [SAFER2-871](https://github.com/benkungawscert1/SAFE3/wiki/SAFER2-871) 測試單：未關單 
@@ -24,3 +23,8 @@
 #### &nbsp;&gt;[GCP SAFE3.0R2 image制作圖](http://10.20.201.33/jira/browse/SAFER2-892)
 #### &nbsp;&gt;bug open
 ##### &nbsp;&nbsp;&nbsp;&nbsp;&gt;&gt; [SAFER2-910](http://10.20.201.33/jira/browse/SAFER2-910) (2018-06-04)
+
+
+
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOd-1QSfFJqiMSl4uSNIxlXf6NKjfydOhQHuK6jv6VIskXgCDN" align="top" height="28" width="28"></a> 
