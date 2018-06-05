@@ -21,7 +21,7 @@
 
 ###  * [SAFER2-892](http://10.20.201.33/jira/browse/SAFER2-892) 測試單：已經關單 (2018-06-04)<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOd-1QSfFJqiMSl4uSNIxlXf6NKjfydOhQHuK6jv6VIskXgCDN" align="top" height="28" width="28"></a> 
 #### &nbsp;&gt;[GCP SAFE3.0R2 image制作圖](http://10.20.201.33/jira/browse/SAFER2-892)
-#### &nbsp;&gt;bug open
+#### &nbsp;&gt;<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS63LMMR_mp47SYE521xlBEKuDoJYty2dNuUPmGm5_xf3mu8JYX" align="top" height="28" width="28">bug open </a> 
 ##### &nbsp;&nbsp;&nbsp;&nbsp;&gt;&gt; [SAFER2-910](http://10.20.201.33/jira/browse/SAFER2-910) (2018-06-04)
 
 
