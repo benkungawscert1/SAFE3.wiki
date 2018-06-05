@@ -27,4 +27,6 @@
 
 
 ***
-<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOd-1QSfFJqiMSl4uSNIxlXf6NKjfydOhQHuK6jv6VIskXgCDN" align="top" height="28" width="28"></a> 
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOd-1QSfFJqiMSl4uSNIxlXf6NKjfydOhQHuK6jv6VIskXgCDN" align="top" height="28" width="28">Close Icon</a> 
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS63LMMR_mp47SYE521xlBEKuDoJYty2dNuUPmGm5_xf3mu8JYX" align="top" height="28" width="28">Bug Icon</a> 
+
