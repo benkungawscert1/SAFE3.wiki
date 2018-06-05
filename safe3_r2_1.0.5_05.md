@@ -3,7 +3,7 @@
 ### * Summary
 | Test <br>Open |Test <br>Closed |Test <br>Total | Bug <br>Found    |
 | :---:         | :---:          | :---:         | :---:            |
-| 2             | 4              | 6             | 3                |
+| 1             | 5              | 6             | 3                |
 
 
 
