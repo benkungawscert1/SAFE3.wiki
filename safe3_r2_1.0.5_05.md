@@ -2,10 +2,10 @@
 ***
 
 
-###  * [SAFER2-871](https://github.com/benkungawscert1/SAFE3/wiki/SAFER2-871) 測試單：未關單 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_sQ3kTwWOieUtX8HyhbFud-Gr24G8W9rPoBT04_3h6Tz9EHI4" align="top" height="28" width="28"></a> 
+###  * [SAFER2-871](https://github.com/benkungawscert1/SAFE3/wiki/SAFER2-871) 測試單：未關單 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnRBl7ZKU_OAac4_TrAT20cuBgsX-pQLC3fO1RNipU62fatNTG" align="top" height="28" width="28"></a> 
 
 #### &nbsp;&gt;[報表功能改善：需能自動調整資料區間間距，呈現在長條圖或折線圖](http://10.20.201.33/jira/browse/SAFER2-871)
-###  * [SAFER2-873](https://github.com/benkungawscert1/SAFE3/wiki/SAFER2-873) 測試單：未關單 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_sQ3kTwWOieUtX8HyhbFud-Gr24G8W9rPoBT04_3h6Tz9EHI4" align="top" height="28" width="28"></a> 
+###  * [SAFER2-873](https://github.com/benkungawscert1/SAFE3/wiki/SAFER2-873) 測試單：未關單 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnRBl7ZKU_OAac4_TrAT20cuBgsX-pQLC3fO1RNipU62fatNTG" align="top" height="28" width="28"></a> 
 #### &nbsp;&gt;[License 修正 - 需要修正license parser](http://10.20.201.33/jira/browse/SAFER2-873)
 
 
