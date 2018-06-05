@@ -1,5 +1,9 @@
 <a href="https://github.com/benkungawscert1/SAFE3/wiki"><img src="https://github.com/benkungawscert1/webhook1/blob/master/home.png" align="top" height="18" width="18">SAFE3 Home</a> 
 ***
+| Test Case<br>Open/Total | Bug Open|
+| ---                     | ---             |
+| 2/6                     | 3               |
+
 
 
 ###  * [SAFER2-871](https://github.com/benkungawscert1/SAFE3/wiki/SAFER2-871) 測試單：未關單 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnRBl7ZKU_OAac4_TrAT20cuBgsX-pQLC3fO1RNipU62fatNTG" align="top" height="28" width="28"></a> 
