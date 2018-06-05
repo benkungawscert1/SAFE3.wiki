@@ -1,6 +1,6 @@
 <a href="https://github.com/benkungawscert1/SAFE3/wiki"><img src="https://github.com/benkungawscert1/webhook1/blob/master/home.png" align="top" height="18" width="18">SAFE3 Home</a>
 ### Safe3 R2 Disk Partition 
-####  *  [locally-installation](https://github.com/benkungawscert1/SAFE3/wiki/safe3r2-disk-partition-locally-installation)
+#### &nbsp; *  [locally-installation](https://github.com/benkungawscert1/SAFE3/wiki/safe3r2-disk-partition-locally-installation)
 
 ### Support Installation metheods
 #### *  [VirtualBox with Host-Only Network](https://github.com/benkungawscert1/SAFE3/wiki/VirtualBox-with-Host-Only-Network)
