@@ -33,7 +33,7 @@
 ***
 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOd-1QSfFJqiMSl4uSNIxlXf6NKjfydOhQHuK6jv6VIskXgCDN" align="top" height="28" width="28">Close Icon</a> 
 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS63LMMR_mp47SYE521xlBEKuDoJYty2dNuUPmGm5_xf3mu8JYX" align="top" height="28" width="28">Bug Icon</a> 
-<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_sQ3kTwWOieUtX8HyhbFud-Gr24G8W9rPoBT04_3h6Tz9EHI4" align="top" height="28" width="28">Open Icon</a> 
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnRBl7ZKU_OAac4_TrAT20cuBgsX-pQLC3fO1RNipU62fatNTG" align="top" height="28" width="28">Open Icon</a> 
 
 
 
