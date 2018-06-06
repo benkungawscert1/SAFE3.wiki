@@ -8,6 +8,9 @@
 
 
 ###  * [SAFER2-871](https://github.com/benkungawscert1/SAFE3/wiki/SAFER2-871) 測試單：未關單 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnRBl7ZKU_OAac4_TrAT20cuBgsX-pQLC3fO1RNipU62fatNTG" align="top" height="28" width="28"></a> 
+#### &nbsp;&gt;<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS63LMMR_mp47SYE521xlBEKuDoJYty2dNuUPmGm5_xf3mu8JYX" align="top" height="28" width="28">bug open </a> 
+##### &nbsp;&nbsp;&nbsp;&nbsp;&gt;&gt; [SAFER2-920](http://10.20.201.33/jira/browse/SAFER2-920) (2018-06-06) 
+
 
 #### &nbsp;&gt;[報表功能改善：需能自動調整資料區間間距，呈現在長條圖或折線圖](http://10.20.201.33/jira/browse/SAFER2-871)
 ###  * [SAFER2-873](https://github.com/benkungawscert1/SAFE3/wiki/SAFER2-873) 測試單：已經關單 (2018-06-01)<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOd-1QSfFJqiMSl4uSNIxlXf6NKjfydOhQHuK6jv6VIskXgCDN" align="top" height="28" width="28"></a>
