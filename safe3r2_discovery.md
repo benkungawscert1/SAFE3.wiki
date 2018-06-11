@@ -24,7 +24,7 @@ rawlog:eps_safe3
 device_vendor:TippingPoint
 ```
 
-```
+``` shell
 device_vendor:TippingPoint @timestamp:June 11th 2018, 16:18:39.683 @version:1 BaseUrl:%2FCKSCC2005%2FProduct%2FProduct00%2FProductsDetailsPage.aspx%3FProductID%3DhsobWfDDQ3TeqtVVMwThc%26AspxAutoDetectCookieSupport%3D1 act:Permit app:HTTP c6a1Label:Client IPv6 c6a2Label:Source IPv6 c6a3Label:Destination IPv6 cat:Security Policy cn1:0 cn1Label:VLAN ID cn2:83823613 cn2Label:Taxonomy cn3:0
 ```
 
