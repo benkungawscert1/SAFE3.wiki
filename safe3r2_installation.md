@@ -4,6 +4,7 @@
 
 ### Safe3 R2 Installation metheods
 #### &nbsp;*  [VirtualBox with Host-Only Network](https://github.com/benkungawscert1/SAFE3/wiki/VirtualBox-with-Host-Only-Network)
+#### &nbsp;*  [VirtualBox with bridging Apple mobile device](https://github.com/benkungawscert1/SAFE3/wiki/VirtualBox-with-bridging-apple-mobile-device)
 #### &nbsp;*  [Hyper-v with Internal Network::(2 nodes safe3r2 clustering)](https://github.com/benkungawscert1/SAFE3/wiki/HyperV-with-internal-Network)
 #### &nbsp;*  AWS
 #### &nbsp;*  [GCP](https://github.com/benkungawscert1/SAFE3/wiki/gcp)
