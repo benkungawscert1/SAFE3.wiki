@@ -17,7 +17,7 @@ rawlog: "safe3r2_alert"
 -rawlog:"TippingPoint" AND -rawlog:"Microsoft-Windows-Security-Auditing"
 rawlog:"TippingPoint=*"
 -rawlog: "TippingPoint"
-
+rawlog:eps_safe3
 ```
 
 
