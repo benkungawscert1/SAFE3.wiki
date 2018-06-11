@@ -19,8 +19,10 @@ rawlog:"TippingPoint=*"
 -rawlog: "TippingPoint"
 rawlog:eps_safe3
 ```
-
-
+### safe3r2-* TippingPoint
+``` shell 
+device_vendor:TippingPoint
+```
 
 
 
