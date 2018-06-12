@@ -23,9 +23,7 @@ rawlog:eps_safe3
 #### _type:event
 ### [safe3r2-* TippingPoint](https://github.com/benkungawscert1/SAFE3/wiki/device_TippingPoint)
 #### _type:syslog
-``` shell 
-device_vendor:TippingPoint
-```
+
 
 
 ## <img src="https://github.com/benkungawscert1/webhook1/blob/master/elastic_icon.jpg" align="top" height="18" width="18">Reference</a>
