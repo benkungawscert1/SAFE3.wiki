@@ -22,7 +22,7 @@ rawlog:eps_safe3
 ### [safe3r2-* Fortinet](https://github.com/benkungawscert1/SAFE3/wiki/device_Fortinet)
 #### _type:event
 ### [safe3r2-* TippingPoint](https://github.com/benkungawscert1/SAFE3/wiki/device_TippingPoint)
-#### _type:event
+#### _type:syslog
 ``` shell 
 device_vendor:TippingPoint
 ```
