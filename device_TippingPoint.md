@@ -39,7 +39,12 @@ eDC-4AA01-CS4948E-101(6A)	Profile Name
 cs2  	                                cs2Label  
 4eda211a-c6cd-468a-af28-3ad068f82ddf	Policy UUID
 ```
+###  selected (parsed) -cs2
+```
+cn3  	cs3Label  
 
+0	Signature UUID
+```
 ### discovery
 ```
 device_vendor:TippingPoint
