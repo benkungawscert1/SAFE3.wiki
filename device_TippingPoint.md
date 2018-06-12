@@ -52,7 +52,13 @@ cs4  	cs4Label  	cs5  	        cs5Label  	cs6Label
 6A 6B	ZoneNames	sms-server	SMS Name	Filter Message Parms
 ```
 
+###  selected (parsed) -c6a*
+```
+c6a1Label  	c6a3Label  	        c6a2Label  
+Client IPv6	Destination IPv6	Source IPv6
 ### discovery
+```
+
 ```
 device_vendor:TippingPoint
 ```
