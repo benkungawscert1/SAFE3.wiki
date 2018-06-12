@@ -34,3 +34,5 @@ device_vendor:TippingPoint @timestamp:June 11th 2018, 16:18:39.683 @version:1 Ba
  
 
 ### [Query String Query](https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-query-string-query.html#query-string-syntax)
+
+### [syslog-parsing/Events-Alerts/syslog-parsing.html](https://help.deepsecurity.trendmicro.com/Events-Alerts/syslog-parsing.html)
