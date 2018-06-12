@@ -34,6 +34,12 @@ cn1  	cn1Label  	cn2  	        cs2Label  	cn3  	cn3Label
 cs1  	                        cs1Label  
 eDC-4AA01-CS4948E-101(6A)	Profile Name
 ```
+###  selected (parsed) -cs2
+```
+cs2  	                                cs2Label  
+4eda211a-c6cd-468a-af28-3ad068f82ddf	Policy UUID
+```
+
 ### discovery
 ```
 device_vendor:TippingPoint
