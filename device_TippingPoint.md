@@ -23,13 +23,17 @@
 src  	        spt  	dst  	        dpt  	name  	                        cnt  	deviceReceiptTime 
 72.30.149.24	52986	10.33.1.11	80	11652: HTTP: Server 404 Error	1	June 8th 2017, 15:37:24.019
 ```
-
+###  selected (parsed) -cn*
 ```
 cn1  	cn1Label  	cn2  	        cs2Label  	cn3  	cn3Label  
 
 0	VLAN ID	        83823361	Policy UUID     0	Packet Trace
 ```
-
+###  selected (parsed) -cs*
+```
+cs1  	                        cs1Label  
+eDC-4AA01-CS4948E-101(6A)	Profile Name
+```
 ### discovery
 ```
 device_vendor:TippingPoint
