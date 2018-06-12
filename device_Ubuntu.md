@@ -3,7 +3,14 @@
 ***
 ### rawlog 
 ```
-
+{
+  "query": {
+    "match": {
+      "rawlog": {
+        "query": "<158>Jun 13 09:18:20 safer2 sudo: pam_unix(sudo:auth): authentication failure; logname=austin uid=1006 euid=0 tty=/dev/pts/2 ruser=austin rhost=  user=austin",
+        "type": "phrase"
+      }
+    }
 ```
 ### _source (parsed)
 ```
@@ -16,6 +23,7 @@
 
 ### discovery
 ```
+action : (userdel usermod useradd)
 
 ```
 
