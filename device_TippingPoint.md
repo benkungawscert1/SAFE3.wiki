@@ -29,7 +29,7 @@ cn1  	cn1Label  	cn2  	        cs2Label  	cn3  	cn3Label
 
 0	VLAN ID	        83823361	Policy UUID     0	Packet Trace
 ```
-###  selected (parsed) -cs*
+###  selected (parsed) -cs1
 ```
 cs1  	                        cs1Label  
 eDC-4AA01-CS4948E-101(6A)	Profile Name
