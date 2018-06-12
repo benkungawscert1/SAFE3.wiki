@@ -18,7 +18,9 @@
 #### &nbsp;&gt;[License 修正 - 需要修正license parser](http://10.20.201.33/jira/browse/SAFER2-873)
 
 #### &nbsp;&gt;<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS63LMMR_mp47SYE521xlBEKuDoJYty2dNuUPmGm5_xf3mu8JYX" align="top" height="28" width="28">bug open </a> 
-##### &nbsp;&nbsp;&nbsp;&nbsp;&gt;&gt; [SAFER2-915](http://10.20.201.33/jira/browse/SAFER2-915) (2018-06-05) 
+##### &nbsp;&nbsp;&nbsp;&nbsp;&gt;&gt; [SAFER2-915](http://10.20.201.33/jira/browse/SAFER2-915) (2018-06-05) closed
+##### &nbsp;&nbsp;&nbsp;&nbsp;&gt;&gt; [SAFER2-941](http://10.20.201.33/jira/browse/SAFER2-941) (2018-06-11) 
+##### &nbsp;&nbsp;&nbsp;&nbsp;&gt;&gt; [SAFER2-940](http://10.20.201.33/jira/browse/SAFER2-940) (2018-06-11) 
 
 ###  * [SAFER2-867](http://10.20.201.33/jira/browse/SAFER2-867) 測試單：已經關單 (2018-06-01)<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOd-1QSfFJqiMSl4uSNIxlXf6NKjfydOhQHuK6jv6VIskXgCDN" align="top" height="28" width="28"></a> 
 #### &nbsp;&gt;[與 AWS S3 介接, safe3可以將資料儲存於AWS S3空間](http://10.20.201.33/jira/browse/SAFER2-867)
