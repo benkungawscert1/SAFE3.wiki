@@ -45,6 +45,13 @@ cn3  	cs3Label
 
 0	Signature UUID
 ```
+
+###  selected (parsed) -cs4~cs6
+```
+cs4  	cs4Label  	cs5  	        cs5Label  	cs6Label  
+6A 6B	ZoneNames	sms-server	SMS Name	Filter Message Parms
+```
+
 ### discovery
 ```
 device_vendor:TippingPoint
