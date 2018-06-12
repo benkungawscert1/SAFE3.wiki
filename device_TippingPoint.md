@@ -23,30 +23,19 @@
 src  	        spt  	dst  	        dpt  	name  	                        cnt  	deviceReceiptTime 
 72.30.149.24	52986	10.33.1.11	80	11652: HTTP: Server 404 Error	1	June 8th 2017, 15:37:24.019
 ```
-###  selected (parsed) -cn*
+###  selected (parsed) -cn* (deviceCustomNumber)
 ```
 cn1  	cn1Label  	cn2  	        cs2Label  	cn3  	cn3Label  
 
 0	VLAN ID	        83823361	Policy UUID     0	Packet Trace
 ```
-###  selected (parsed) -cs1
+###  selected (parsed) -cs* (deviceCustomString )
 ```
-cs1  	                        cs1Label  
-eDC-4AA01-CS4948E-101(6A)	Profile Name
-```
-###  selected (parsed) -cs2
-```
-cs2  	                                cs2Label  
-4eda211a-c6cd-468a-af28-3ad068f82ddf	Policy UUID
-```
-###  selected (parsed) -cs3
-```
-cn3  	cs3Label  
-
-0	Signature UUID
+cs1  	                  cs1Label      cs2  	                             cs2Label     cs3  	  cs3Label  
+eDC-4AA01-CS4948E-101(6A) Profile Name  4eda211a-c6cd-468a-af28-3ad068f82ddf Policy UUID  0	  Signature UUID
 ```
 
-###  selected (parsed) -cs4~cs6
+###  selected (parsed) -cs* (deviceCustomString )
 ```
 cs4  	cs4Label  	cs5  	        cs5Label  	cs6Label  
 6A 6B	ZoneNames	sms-server	SMS Name	Filter Message Parms
