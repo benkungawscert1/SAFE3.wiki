@@ -3,7 +3,16 @@
 ***
 ### rawlog 
 ```
-
+{
+  "query": {
+    "match": {
+      "rawlog": {
+        "query": "<158>CEF:0|TippingPoint|UnityOne|1.0.0.17|12970|12970: DNS: ISC BIND UDP DNS Number of Answers Buffer Overflow Vulnerability|4|app=UDP cnt=16 dst=10.34.2.155 dpt=13203 act=Permit cn1=0 cn1Label=VLAN ID cn2=16844796 cn2Label=Taxonomy cn3=0 cn3Label=Packet Trace cs1=eDC-4AA01-CS4948E-101(6A) cs1Label=Profile Name cs2=4eda211a-c6cd-468a-af28-3ad068f82ddf cs2Label=Policy UUID cs3=00000001-0001-0001-0001-000000012970 cs3Label=Signature UUID cs4=6A 6B cs4Label=ZoneNames cs5=sms-server cs5Label=SMS Name dvchost=TP1400N cs6=  cs6Label=Filter Message Parms src=10.33.1.11 spt=53 externalId=18068678 rt=1496907446069 cat=Vulnerabilities proto=UDP deviceInboundInterface=11 c6a2= c6a2Label=Source IPv6 c6a3= c6a3Label=Destination IPv6 request= requestMethod= dhost= sourceTranslatedAddress=10.34.8.158 c6a1= c6a1Label=Client IPv6 suser= sntdom= duser= dntdom=",
+        "type": "phrase"
+      }
+    }
+  }
+}
 ```
 ### _source (parsed)
 ```
