@@ -16,5 +16,5 @@ src  	spt  	dst  	dpt  	name  	cnt  	deviceReceiptTime
 
 ### discovery
 ```
-
+device_vendor:TippingPoint
 ```
