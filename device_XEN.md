@@ -3,7 +3,16 @@
 ***
 ### rawlog 
 ```
-
+{
+  "query": {
+    "match": {
+      "rawlog": {
+        "query": "<158>Jun 13 11:44:13 TW-SL-210 xapi: [debug|TW-SL-210|10246693 UNIX /var/xapi/xapi|VBD.create R:0a6847b56e36|audit] VBD.create: VM = '1156i52e-eq48-9852-6iop-w4ee8th592vcz (__gui__WEBUSE)';",
+        "type": "phrase"
+      }
+    }
+  }
+}
 ```
 ### _source (parsed)
 ```
