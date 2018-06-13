@@ -16,7 +16,7 @@
 ```
 ### _source (parsed)
 ```
-
+Success: local auth user Austin from HTTP request from Internet with User-Agent: CAARCServe RHA xmlrpc wrapper @timestamp:June 13th 2018, 11:45:30.017 @version:1 action:login_with_password deviceName:10.33.1.11 facility:local5 host:192.168.137.52 logTime:Jun 13 11:45:29 message:from HTTP request from Internet with User-Agent: CAARCServe RHA xmlrpc wrapper objName:session rawlog:<158>Jun 13 11:45:29 local5.debug 10.33.1.11 xapi: [debug|TW-sx-089|769035 INET 0.0.0.0:80|session.login_with_password D:364ed73ed288|xapi] Success: local auth, user Austin from HTTP request from Internet with User-Agent: CAARCServe RHA xmlrpc wrapper sessionId:769035 severity:debug srcProcess:xapi srcProcess2:xapi srcUser:Austin status:Success: syslog_facility:local3 syslog_facility_code:19 syslog_pri:158, 158 syslog_severity:informational syslog_severity_code:6 taskId:D:364ed73ed288 type:syslog _id:AWP3P5ewm_UsixI5LH5L _type:syslog _index:safe3r2-2018.06.13 _score: -
 ```
 ### selected (parsed)
 ```
