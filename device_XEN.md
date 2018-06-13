@@ -20,12 +20,19 @@ Success: local auth user Austin from HTTP request from Internet with User-Agent:
 ```
 ### selected (parsed)
 ```
+srcUser 	deviceName 	action 	                logTime  
+Emma	        172.30.149.56	login_with_password	Jun 13 11:46:38
 
+
+hostName 	vmID 	vmUID 	                                action 	        logTime  
+TW-SL-210	LOGTEST	sa5f84y-ec27-99fb-bx4e-6g5bbb8ud0eb	VBD.create	Jun 13 11:47:28
 ```
 
-### discovery
+### discovery (Hypervisor-Xen-Account_login_eDC )
 ```
-
-
+_exists_:srcProcess AND _exists_:srcUser AND action:login*
 ```
-
+### discovery (Hypervisor-Xen-VM_Management_eDC )
+```
+_exists_:vmUID
+```
