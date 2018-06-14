@@ -21,3 +21,8 @@
 |item check       |status|
 |--               |--    |
 |Time Setting     |ok    |
+
+## System Backup / Restore
+|item check       |Backup System Configuration|Backup Data|
+|--               |--    |--                              |
+|ftp              |ok    |malfunction                     |
