@@ -2,8 +2,8 @@
 <a href="https://github.com/benkungawscert1/SAFE3/wiki"><img src="https://github.com/benkungawscert1/webhook1/blob/master/home.png" align="top" height="18" width="18">SAFE3 Home</a>
 ***
 ## >>>My SAFE3 R2>>>
-### SAFE3 R2 Image testing  
 
+###  [SAFE3 R2 Image testing](https://github.com/benkungawscert1/SAFE3/wiki/safe3r2_imageTesting)
 #### &nbsp;&nbsp;&nbsp; safe3_r2_1.0.3_13 (safe3r2  can not receive log from generator)
 #### &nbsp;&nbsp;&nbsp; safe3_r2_1.0.4_01
 #### &nbsp;&nbsp;&nbsp; [safe3_r2_1.0.4_03](https://github.com/benkungawscert1/SAFE3/wiki/safe3_r2_1.0.4_03)|[issue](https://github.com/benkungawscert1/SAFE3/wiki/issue_safe3_r2_1.0.4_03)
