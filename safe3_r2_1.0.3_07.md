@@ -31,5 +31,4 @@
 |ftp              |ok    |malfunction                     |
 
 
-
-![https://www.onedesk.com/wordpress/wp-content/uploads/2013/02/fail.png](https://www.onedesk.com/wordpress/wp-content/uploads/2013/02/fail.png)
+<a href="https://github.com/benkungawscert1/SAFE3/wiki"><img src="https://www.onedesk.com/wordpress/wp-content/uploads/2013/02/fail.png" align="top" height="18" width="18">fail</a>
