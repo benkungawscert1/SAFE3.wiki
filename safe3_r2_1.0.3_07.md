@@ -1,9 +1,9 @@
 # Search
 ## Keyword
 ###
-|log generator       |rawlog receive|
-|--                  |--            |
-|Windows             |ok            |
+|log generator       |rawlog receive|Selected Fields|discovery       |
+|--                  |--            |--             |--              |
+|Windows             |ok            |EventID        |EventID : "4720"|  
 
 
 # System 
