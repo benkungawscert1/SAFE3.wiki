@@ -4,6 +4,12 @@
 |log generator       |rawlog receive|Selected Fields|discovery       |
 |--                  |--            |--             |--              |
 |Windows             |ok            |EventID        |EventID : "4720"|  
+
+|open                                   |status        |
+|--                                     |--            |
+|OS_Windows-Windows-Account_Created_eDC |malfunction   | 
+
+
 # Report
 ## Management
 |generate report     |status         |
