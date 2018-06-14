@@ -26,3 +26,7 @@
 |item check       |Backup System Configuration|Backup Data|
 |--               |--    |--                              |
 |ftp              |ok    |malfunction                     |
+
+
+
+![https://www.onedesk.com/wordpress/wp-content/uploads/2013/02/fail.png](https://www.onedesk.com/wordpress/wp-content/uploads/2013/02/fail.png)
