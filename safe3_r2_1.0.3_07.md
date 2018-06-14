@@ -10,7 +10,7 @@
 
 |open                                   |status        |
 |--                                     |--            |
-|OS_Windows-Windows-Account_Created_eDC |malfunction   | 
+|OS_Windows-Windows-Account_Created_eDC |malfunction <a href="https://github.com/benkungawscert1/SAFE3/wiki"><img src="https://www.onedesk.com/wordpress/wp-content/uploads/2013/02/fail.png" align="top" height="50" width="50"></a>  | 
 
 
 # Report
@@ -30,5 +30,5 @@
 |--               |--    |--                              |
 |ftp              |ok    |malfunction                     |
 
-
+***
 <a href="https://github.com/benkungawscert1/SAFE3/wiki"><img src="https://www.onedesk.com/wordpress/wp-content/uploads/2013/02/fail.png" align="top" height="50" width="50">fail</a>
