@@ -24,7 +24,7 @@
 #### [SAFE3.0R2_Operating_Instruction](https://10.20.201.33/xwiki/bin/view/SAFE3_v2/SAFE3_R2_Operating_Instruction)
 #### [SAFE3_R2](https://10.20.201.33/xwiki/bin/view/SAFE3_v2/#Attachments)
 
-
+EPS(每秒收集事件數)
 ***
 ## >>>My SAFE3 R1>>>
 
