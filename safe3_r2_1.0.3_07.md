@@ -17,7 +17,7 @@
 ## Management
 |generate report     |status         |
 |--                  |--             |
-|generate report     |malfunction    |
+|generate report     |malfunction <a href="https://github.com/benkungawscert1/SAFE3/wiki"><img src="https://www.onedesk.com/wordpress/wp-content/uploads/2013/02/fail.png" align="top" height="50" width="50"></a>   |
 # System 
 ## Environment
 
@@ -28,7 +28,7 @@
 ## System Backup / Restore
 |item check       |Backup System Configuration|Backup Data|
 |--               |--    |--                              |
-|ftp              |ok    |malfunction                     |
+|ftp              |ok    |malfunction <a href="https://github.com/benkungawscert1/SAFE3/wiki"><img src="https://www.onedesk.com/wordpress/wp-content/uploads/2013/02/fail.png" align="top" height="50" width="50"></a>                    |
 
 ***
 <a href="https://github.com/benkungawscert1/SAFE3/wiki"><img src="https://www.onedesk.com/wordpress/wp-content/uploads/2013/02/fail.png" align="top" height="50" width="50">fail</a>
