@@ -1,7 +1,6 @@
 # System 
 ## Environment
-### Time Setting
-### 
-|status|d|
-|--|--|
-|ok|d|
+
+|item check       |status|
+|--               |--    |
+|Time Setting     |ok    |
