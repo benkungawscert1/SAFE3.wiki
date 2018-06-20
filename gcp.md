@@ -55,3 +55,6 @@ safe2r2-on-gcp1@safe2r2-on-gcp1:~$ sudo su - safe-menu
 
 
 ```
+
+
+[Google Compute Engine ( GCE ) 使用 PuTTY SSH 登入實例](https://www.techcoke.com/2017/01/google-compute-engine-putty-ssh-instances.html)
